@@ -1,0 +1,110 @@
+{
+  "fingerprint": "8305043cf5ff0542",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_C",
+    "setting": "80%",
+    "split": 2,
+    "seed": 44,
+    "k": 8,
+    "method_id": "M09",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.005,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "lambda_edge": 1.0,
+      "k_edges": 8,
+      "pretrain_epochs": 50,
+      "refresh_every": 10,
+      "cand_pool": 8192
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.8,
+    "labeled_total": 2453,
+    "class_counts": {
+      "0": 2334,
+      "1": 119
+    },
+    "seed": 44
+  },
+  "metrics": {
+    "accuracy": 86.59,
+    "macro_f1": 58.89,
+    "macro_recall": 67.34,
+    "macro_precision": 57.13,
+    "weighted_f1": 89.34,
+    "gmean_original": 63.87,
+    "gmean_nonzero": 63.87,
+    "per_class_recall": {
+      "No stroke": 88.68,
+      "Stroke": 46.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.96,
+      "Stroke": 17.29
+    },
+    "per_class_f1": {
+      "No stroke": 92.64,
+      "Stroke": 25.14
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        862,
+        110
+      ],
+      [
+        27,
+        23
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M09",
+    "method": "GraphSMOTE",
+    "group": "Graph Imbalance",
+    "seed": 44,
+    "train_time_s": 12.38,
+    "peak_mem_mb": 384.34,
+    "selected_epoch": 3,
+    "epochs_run": 100,
+    "best_val_f1": 56.32,
+    "hparams": {
+      "lr": 0.005,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "lambda_edge": 1.0,
+      "k_edges": 8,
+      "pretrain_epochs": 50,
+      "refresh_every": 10,
+      "cand_pool": 8192
+    },
+    "diagnostics": {
+      "synthetic_per_class": [
+        0,
+        2215
+      ],
+      "k_edges": 8
+    }
+  },
+  "duration_s": 14.85,
+  "timestamp": "2026-11-17T01:53:15"
+}

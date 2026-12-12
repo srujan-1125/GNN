@@ -1,0 +1,97 @@
+{
+  "fingerprint": "907732e35285a3fa",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_C",
+    "setting": "20%",
+    "split": 1,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M11",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "ppr_alpha": 0.15
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.2,
+    "labeled_total": 613,
+    "class_counts": {
+      "0": 583,
+      "1": 30
+    },
+    "seed": 43
+  },
+  "metrics": {
+    "accuracy": 85.13,
+    "macro_f1": 52.75,
+    "macro_recall": 56.14,
+    "macro_precision": 52.64,
+    "weighted_f1": 88.04,
+    "gmean_original": 46.03,
+    "gmean_nonzero": 46.03,
+    "per_class_recall": {
+      "No stroke": 88.27,
+      "Stroke": 24.0
+    },
+    "per_class_precision": {
+      "No stroke": 95.76,
+      "Stroke": 9.52
+    },
+    "per_class_f1": {
+      "No stroke": 91.86,
+      "Stroke": 13.64
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        858,
+        114
+      ],
+      [
+        38,
+        12
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M11",
+    "method": "ReNode",
+    "group": "Topology Reweight",
+    "seed": 43,
+    "train_time_s": 3.42,
+    "peak_mem_mb": 80.23,
+    "selected_epoch": 2,
+    "epochs_run": 100,
+    "best_val_f1": 60.44,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "ppr_alpha": 0.15
+    },
+    "diagnostics": {
+      "renode_weight_min": 0.5,
+      "renode_weight_max": 1.5
+    }
+  },
+  "duration_s": 3.46,
+  "timestamp": "2026-11-16T23:59:05"
+}

@@ -1,0 +1,97 @@
+{
+  "fingerprint": "dabc191f03fd9746",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_C",
+    "setting": "40%",
+    "split": 4,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M11",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "ppr_alpha": 0.15
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.4,
+    "labeled_total": 1226,
+    "class_counts": {
+      "0": 1166,
+      "1": 60
+    },
+    "seed": 43
+  },
+  "metrics": {
+    "accuracy": 78.38,
+    "macro_f1": 54.68,
+    "macro_recall": 71.2,
+    "macro_precision": 55.48,
+    "weighted_f1": 84.31,
+    "gmean_original": 70.76,
+    "gmean_nonzero": 70.76,
+    "per_class_recall": {
+      "No stroke": 79.14,
+      "Stroke": 63.27
+    },
+    "per_class_precision": {
+      "No stroke": 97.72,
+      "Stroke": 13.25
+    },
+    "per_class_f1": {
+      "No stroke": 87.45,
+      "Stroke": 21.91
+    },
+    "support": {
+      "No stroke": 973,
+      "Stroke": 49
+    },
+    "confusion_matrix": [
+      [
+        770,
+        203
+      ],
+      [
+        18,
+        31
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M11",
+    "method": "ReNode",
+    "group": "Topology Reweight",
+    "seed": 43,
+    "train_time_s": 3.45,
+    "peak_mem_mb": 80.24,
+    "selected_epoch": 46,
+    "epochs_run": 100,
+    "best_val_f1": 56.19,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "ppr_alpha": 0.15
+    },
+    "diagnostics": {
+      "renode_weight_min": 0.5,
+      "renode_weight_max": 1.5
+    }
+  },
+  "duration_s": 3.49,
+  "timestamp": "2026-11-17T05:03:22"
+}
