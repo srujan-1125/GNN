@@ -1,0 +1,107 @@
+{
+  "fingerprint": "1fcb0d180689fed9",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=5",
+    "split": 0,
+    "seed": 43,
+    "k": 5,
+    "method_id": "M18",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 15,
+      "pseudo_weight": 0.5,
+      "unc_thresh": 0.25,
+      "conf_thresh": 0.6,
+      "pl_rate": 0.1
+    }
+  },
+  "setting_info": {
+    "k": 5,
+    "num_edges": 33354,
+    "edge_homophily": 0.9165
+  },
+  "metrics": {
+    "accuracy": 92.95,
+    "macro_f1": 57.25,
+    "macro_recall": 56.46,
+    "macro_precision": 58.39,
+    "weighted_f1": 92.5,
+    "gmean_original": 39.38,
+    "gmean_nonzero": 39.38,
+    "per_class_recall": {
+      "No stroke": 96.91,
+      "Stroke": 16.0
+    },
+    "per_class_precision": {
+      "No stroke": 95.73,
+      "Stroke": 21.05
+    },
+    "per_class_f1": {
+      "No stroke": 96.32,
+      "Stroke": 18.18
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        942,
+        30
+      ],
+      [
+        42,
+        8
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M18",
+    "method": "GraphUAT + Cluster",
+    "group": "Semi-Supervised",
+    "seed": 43,
+    "train_time_s": 7.18,
+    "peak_mem_mb": 68.44,
+    "selected_epoch": 1,
+    "epochs_run": 100,
+    "best_val_f1": 53.82,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 15,
+      "pseudo_weight": 0.5,
+      "unc_thresh": 0.25,
+      "conf_thresh": 0.6,
+      "pl_rate": 0.1
+    },
+    "diagnostics": {
+      "cumulative": {
+        "accepted_total": 7395,
+        "accepted_per_class": [
+          7395,
+          0
+        ],
+        "epochs_with_pseudo": 85
+      }
+    }
+  },
+  "duration_s": 7.19,
+  "timestamp": "2026-11-16T12:17:45"
+}

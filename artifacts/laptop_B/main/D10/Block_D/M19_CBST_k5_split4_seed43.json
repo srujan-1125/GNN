@@ -1,0 +1,105 @@
+{
+  "fingerprint": "3032f3e94b99a0a1",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=5",
+    "split": 4,
+    "seed": 43,
+    "k": 5,
+    "method_id": "M19",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 15,
+      "pseudo_weight": 0.5,
+      "p_start": 0.2,
+      "p_end": 0.3
+    }
+  },
+  "setting_info": {
+    "k": 5,
+    "num_edges": 33354,
+    "edge_homophily": 0.9165
+  },
+  "metrics": {
+    "accuracy": 93.74,
+    "macro_f1": 55.13,
+    "macro_recall": 54.07,
+    "macro_precision": 57.79,
+    "weighted_f1": 92.76,
+    "gmean_original": 31.61,
+    "gmean_nonzero": 31.61,
+    "per_class_recall": {
+      "No stroke": 97.94,
+      "Stroke": 10.2
+    },
+    "per_class_precision": {
+      "No stroke": 95.59,
+      "Stroke": 20.0
+    },
+    "per_class_f1": {
+      "No stroke": 96.75,
+      "Stroke": 13.51
+    },
+    "support": {
+      "No stroke": 973,
+      "Stroke": 49
+    },
+    "confusion_matrix": [
+      [
+        953,
+        20
+      ],
+      [
+        44,
+        5
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M19",
+    "method": "CBST",
+    "group": "Semi-Supervised",
+    "seed": 43,
+    "train_time_s": 2.84,
+    "peak_mem_mb": 60.69,
+    "selected_epoch": 1,
+    "epochs_run": 100,
+    "best_val_f1": 57.21,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 15,
+      "pseudo_weight": 0.5,
+      "p_start": 0.2,
+      "p_end": 0.3
+    },
+    "diagnostics": {
+      "cumulative": {
+        "accepted_total": 32056,
+        "accepted_per_class": [
+          32056,
+          0
+        ],
+        "epochs_with_pseudo": 85
+      }
+    }
+  },
+  "duration_s": 2.85,
+  "timestamp": "2026-11-17T05:23:15"
+}
