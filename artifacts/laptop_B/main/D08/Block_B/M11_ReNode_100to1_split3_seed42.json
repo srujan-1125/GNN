@@ -1,0 +1,144 @@
+{
+  "fingerprint": "f28fd349b427cad3",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_B",
+    "setting": "100:1",
+    "split": 3,
+    "seed": 42,
+    "k": 8,
+    "method_id": "M11",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "ppr_alpha": 0.15
+    }
+  },
+  "setting_info": {
+    "setting": "100:1",
+    "requested_ratio": 100.0,
+    "realized_ratio": 103.46,
+    "labeled_budget_target": 1961,
+    "labeled_total": 1961,
+    "class_counts": {
+      "0": 1345,
+      "1": 135,
+      "2": 425,
+      "3": 43,
+      "4": 13
+    },
+    "infeasible_ratios": {},
+    "seed": 42,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 42.25,
+    "macro_f1": 34.69,
+    "macro_recall": 36.68,
+    "macro_precision": 34.28,
+    "weighted_f1": 41.38,
+    "gmean_original": 34.35,
+    "gmean_nonzero": 34.35,
+    "per_class_recall": {
+      "KL0": 65.13,
+      "KL1": 25.42,
+      "KL2": 25.98,
+      "KL3": 30.88,
+      "KL4": 36.0
+    },
+    "per_class_precision": {
+      "KL0": 56.01,
+      "KL1": 25.76,
+      "KL2": 39.65,
+      "KL3": 29.52,
+      "KL4": 20.45
+    },
+    "per_class_f1": {
+      "KL0": 60.23,
+      "KL1": 25.59,
+      "KL2": 31.39,
+      "KL3": 30.18,
+      "KL4": 26.09
+    },
+    "support": {
+      "KL0": 651,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 217,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        424,
+        112,
+        65,
+        34,
+        16
+      ],
+      [
+        158,
+        76,
+        41,
+        19,
+        5
+      ],
+      [
+        131,
+        89,
+        113,
+        83,
+        19
+      ],
+      [
+        44,
+        18,
+        58,
+        67,
+        30
+      ],
+      [
+        0,
+        0,
+        8,
+        24,
+        18
+      ]
+    ],
+    "roc_auc": 72.24,
+    "pr_auc": 34.24,
+    "method_id": "M11",
+    "method": "ReNode",
+    "group": "Topology Reweight",
+    "seed": 42,
+    "train_time_s": 10.34,
+    "peak_mem_mb": 161.07,
+    "selected_epoch": 104,
+    "epochs_run": 154,
+    "best_val_f1": 34.9,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "ppr_alpha": 0.15
+    },
+    "diagnostics": {
+      "renode_weight_min": 0.5,
+      "renode_weight_max": 1.5
+    }
+  },
+  "duration_s": 10.41,
+  "timestamp": "2026-11-18T04:41:29"
+}
