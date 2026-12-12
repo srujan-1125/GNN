@@ -1,0 +1,98 @@
+{
+  "fingerprint": "070edbac99a23fc2",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=5",
+    "split": 2,
+    "seed": 44,
+    "k": 5,
+    "method_id": "M10",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    }
+  },
+  "setting_info": {
+    "k": 5,
+    "num_edges": 33354,
+    "edge_homophily": 0.9165
+  },
+  "metrics": {
+    "accuracy": 91.59,
+    "macro_f1": 57.96,
+    "macro_recall": 58.58,
+    "macro_precision": 57.46,
+    "weighted_f1": 91.88,
+    "gmean_original": 45.76,
+    "gmean_nonzero": 45.76,
+    "per_class_recall": {
+      "No stroke": 95.16,
+      "Stroke": 22.0
+    },
+    "per_class_precision": {
+      "No stroke": 95.95,
+      "Stroke": 18.97
+    },
+    "per_class_f1": {
+      "No stroke": 95.56,
+      "Stroke": 20.37
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        925,
+        47
+      ],
+      [
+        39,
+        11
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M10",
+    "method": "GraphENS",
+    "group": "Graph Imbalance",
+    "seed": 44,
+    "train_time_s": 5.0,
+    "peak_mem_mb": 81.72,
+    "selected_epoch": 16,
+    "epochs_run": 100,
+    "best_val_f1": 58.06,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 5.01,
+  "timestamp": "2026-11-17T02:02:24"
+}

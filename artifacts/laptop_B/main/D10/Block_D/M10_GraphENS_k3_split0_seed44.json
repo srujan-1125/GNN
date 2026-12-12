@@ -1,0 +1,98 @@
+{
+  "fingerprint": "688e6ff0bcf76a21",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=3",
+    "split": 0,
+    "seed": 44,
+    "k": 3,
+    "method_id": "M10",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    }
+  },
+  "setting_info": {
+    "k": 3,
+    "num_edges": 20392,
+    "edge_homophily": 0.9162
+  },
+  "metrics": {
+    "accuracy": 92.27,
+    "macro_f1": 60.34,
+    "macro_recall": 60.84,
+    "macro_precision": 59.91,
+    "weighted_f1": 92.44,
+    "gmean_original": 49.88,
+    "gmean_nonzero": 49.88,
+    "per_class_recall": {
+      "No stroke": 95.68,
+      "Stroke": 26.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.17,
+      "Stroke": 23.64
+    },
+    "per_class_f1": {
+      "No stroke": 95.93,
+      "Stroke": 24.76
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        930,
+        42
+      ],
+      [
+        37,
+        13
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M10",
+    "method": "GraphENS",
+    "group": "Graph Imbalance",
+    "seed": 44,
+    "train_time_s": 10.94,
+    "peak_mem_mb": 62.21,
+    "selected_epoch": 220,
+    "epochs_run": 270,
+    "best_val_f1": 59.0,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 10.95,
+  "timestamp": "2026-11-16T12:14:30"
+}

@@ -1,0 +1,98 @@
+{
+  "fingerprint": "3574c0ba8d153b44",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=8",
+    "split": 0,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M10",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    }
+  },
+  "setting_info": {
+    "k": 8,
+    "num_edges": 52686,
+    "edge_homophily": 0.9177
+  },
+  "metrics": {
+    "accuracy": 86.11,
+    "macro_f1": 59.56,
+    "macro_recall": 69.93,
+    "macro_precision": 57.66,
+    "weighted_f1": 89.12,
+    "gmean_original": 67.59,
+    "gmean_nonzero": 67.59,
+    "per_class_recall": {
+      "No stroke": 87.86,
+      "Stroke": 52.0
+    },
+    "per_class_precision": {
+      "No stroke": 97.27,
+      "Stroke": 18.06
+    },
+    "per_class_f1": {
+      "No stroke": 92.32,
+      "Stroke": 26.8
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        854,
+        118
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M10",
+    "method": "GraphENS",
+    "group": "Graph Imbalance",
+    "seed": 43,
+    "train_time_s": 6.35,
+    "peak_mem_mb": 110.62,
+    "selected_epoch": 18,
+    "epochs_run": 100,
+    "best_val_f1": 56.56,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 6.36,
+  "timestamp": "2026-11-16T12:22:18"
+}

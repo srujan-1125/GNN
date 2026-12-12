@@ -1,0 +1,98 @@
+{
+  "fingerprint": "e563252c4b41b2ab",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=3",
+    "split": 4,
+    "seed": 42,
+    "k": 3,
+    "method_id": "M08",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    }
+  },
+  "setting_info": {
+    "k": 3,
+    "num_edges": 20392,
+    "edge_homophily": 0.9162
+  },
+  "metrics": {
+    "accuracy": 91.39,
+    "macro_f1": 54.6,
+    "macro_recall": 54.78,
+    "macro_precision": 54.44,
+    "weighted_f1": 91.55,
+    "gmean_original": 36.89,
+    "gmean_nonzero": 36.89,
+    "per_class_recall": {
+      "No stroke": 95.27,
+      "Stroke": 14.29
+    },
+    "per_class_precision": {
+      "No stroke": 95.67,
+      "Stroke": 13.21
+    },
+    "per_class_f1": {
+      "No stroke": 95.47,
+      "Stroke": 13.73
+    },
+    "support": {
+      "No stroke": 973,
+      "Stroke": 49
+    },
+    "confusion_matrix": [
+      [
+        927,
+        46
+      ],
+      [
+        42,
+        7
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M08",
+    "method": "SMOTE-GCN",
+    "group": "Sampling",
+    "seed": 42,
+    "train_time_s": 3.06,
+    "peak_mem_mb": 63.68,
+    "selected_epoch": 63,
+    "epochs_run": 113,
+    "best_val_f1": 59.0,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 3.08,
+  "timestamp": "2026-11-17T05:17:35"
+}

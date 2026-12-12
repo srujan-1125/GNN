@@ -1,0 +1,98 @@
+{
+  "fingerprint": "de011bb588ee079d",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=5",
+    "split": 3,
+    "seed": 43,
+    "k": 5,
+    "method_id": "M08",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    }
+  },
+  "setting_info": {
+    "k": 5,
+    "num_edges": 33354,
+    "edge_homophily": 0.9165
+  },
+  "metrics": {
+    "accuracy": 87.48,
+    "macro_f1": 56.6,
+    "macro_recall": 61.16,
+    "macro_precision": 55.41,
+    "weighted_f1": 89.62,
+    "gmean_original": 53.76,
+    "gmean_nonzero": 53.76,
+    "per_class_recall": {
+      "No stroke": 90.33,
+      "Stroke": 32.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.27,
+      "Stroke": 14.55
+    },
+    "per_class_f1": {
+      "No stroke": 93.21,
+      "Stroke": 20.0
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        878,
+        94
+      ],
+      [
+        34,
+        16
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M08",
+    "method": "SMOTE-GCN",
+    "group": "Sampling",
+    "seed": 43,
+    "train_time_s": 3.39,
+    "peak_mem_mb": 82.85,
+    "selected_epoch": 28,
+    "epochs_run": 100,
+    "best_val_f1": 63.12,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 3.41,
+  "timestamp": "2026-11-17T03:42:19"
+}

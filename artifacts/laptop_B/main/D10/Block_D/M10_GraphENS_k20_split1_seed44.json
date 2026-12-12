@@ -1,0 +1,98 @@
+{
+  "fingerprint": "fccdc1f65960df54",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=20",
+    "split": 1,
+    "seed": 44,
+    "k": 20,
+    "method_id": "M10",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    }
+  },
+  "setting_info": {
+    "k": 20,
+    "num_edges": 129084,
+    "edge_homophily": 0.9181
+  },
+  "metrics": {
+    "accuracy": 88.55,
+    "macro_f1": 56.01,
+    "macro_recall": 58.88,
+    "macro_precision": 55.0,
+    "weighted_f1": 90.14,
+    "gmean_original": 48.85,
+    "gmean_nonzero": 48.85,
+    "per_class_recall": {
+      "No stroke": 91.77,
+      "Stroke": 26.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.02,
+      "Stroke": 13.98
+    },
+    "per_class_f1": {
+      "No stroke": 93.85,
+      "Stroke": 18.18
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        892,
+        80
+      ],
+      [
+        37,
+        13
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M10",
+    "method": "GraphENS",
+    "group": "Graph Imbalance",
+    "seed": 44,
+    "train_time_s": 12.36,
+    "peak_mem_mb": 225.47,
+    "selected_epoch": 16,
+    "epochs_run": 100,
+    "best_val_f1": 61.8,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 12.37,
+  "timestamp": "2026-11-17T00:42:41"
+}

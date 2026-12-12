@@ -1,0 +1,98 @@
+{
+  "fingerprint": "6a5dae35caeece00",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=12",
+    "split": 0,
+    "seed": 43,
+    "k": 12,
+    "method_id": "M08",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    }
+  },
+  "setting_info": {
+    "k": 12,
+    "num_edges": 78306,
+    "edge_homophily": 0.9177
+  },
+  "metrics": {
+    "accuracy": 89.73,
+    "macro_f1": 55.92,
+    "macro_recall": 57.6,
+    "macro_precision": 55.08,
+    "weighted_f1": 90.75,
+    "gmean_original": 45.28,
+    "gmean_nonzero": 45.28,
+    "per_class_recall": {
+      "No stroke": 93.21,
+      "Stroke": 22.0
+    },
+    "per_class_precision": {
+      "No stroke": 95.87,
+      "Stroke": 14.29
+    },
+    "per_class_f1": {
+      "No stroke": 94.52,
+      "Stroke": 17.32
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        906,
+        66
+      ],
+      [
+        39,
+        11
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M08",
+    "method": "SMOTE-GCN",
+    "group": "Sampling",
+    "seed": 43,
+    "train_time_s": 6.1,
+    "peak_mem_mb": 150.4,
+    "selected_epoch": 47,
+    "epochs_run": 100,
+    "best_val_f1": 56.58,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 6.12,
+  "timestamp": "2026-11-16T12:28:06"
+}

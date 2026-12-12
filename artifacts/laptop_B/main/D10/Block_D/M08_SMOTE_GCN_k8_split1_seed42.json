@@ -1,0 +1,98 @@
+{
+  "fingerprint": "ee1f92af078d4f6c",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=8",
+    "split": 1,
+    "seed": 42,
+    "k": 8,
+    "method_id": "M08",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    }
+  },
+  "setting_info": {
+    "k": 8,
+    "num_edges": 52686,
+    "edge_homophily": 0.9177
+  },
+  "metrics": {
+    "accuracy": 88.45,
+    "macro_f1": 57.55,
+    "macro_recall": 61.68,
+    "macro_precision": 56.16,
+    "weighted_f1": 90.23,
+    "gmean_original": 54.07,
+    "gmean_nonzero": 54.07,
+    "per_class_recall": {
+      "No stroke": 91.36,
+      "Stroke": 32.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.31,
+      "Stroke": 16.0
+    },
+    "per_class_f1": {
+      "No stroke": 93.77,
+      "Stroke": 21.33
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        888,
+        84
+      ],
+      [
+        34,
+        16
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M08",
+    "method": "SMOTE-GCN",
+    "group": "Sampling",
+    "seed": 42,
+    "train_time_s": 4.39,
+    "peak_mem_mb": 111.58,
+    "selected_epoch": 28,
+    "epochs_run": 100,
+    "best_val_f1": 61.74,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 4.41,
+  "timestamp": "2026-11-17T00:24:27"
+}

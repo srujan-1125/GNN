@@ -1,0 +1,98 @@
+{
+  "fingerprint": "f008db7e88d87c5e",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=12",
+    "split": 1,
+    "seed": 42,
+    "k": 12,
+    "method_id": "M08",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    }
+  },
+  "setting_info": {
+    "k": 12,
+    "num_edges": 78306,
+    "edge_homophily": 0.9177
+  },
+  "metrics": {
+    "accuracy": 90.31,
+    "macro_f1": 58.44,
+    "macro_recall": 60.76,
+    "macro_precision": 57.19,
+    "weighted_f1": 91.27,
+    "gmean_original": 51.17,
+    "gmean_nonzero": 51.17,
+    "per_class_recall": {
+      "No stroke": 93.52,
+      "Stroke": 28.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.19,
+      "Stroke": 18.18
+    },
+    "per_class_f1": {
+      "No stroke": 94.84,
+      "Stroke": 22.05
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        909,
+        63
+      ],
+      [
+        36,
+        14
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M08",
+    "method": "SMOTE-GCN",
+    "group": "Sampling",
+    "seed": 42,
+    "train_time_s": 6.03,
+    "peak_mem_mb": 149.77,
+    "selected_epoch": 30,
+    "epochs_run": 100,
+    "best_val_f1": 60.77,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 6.05,
+  "timestamp": "2026-11-17T00:29:32"
+}

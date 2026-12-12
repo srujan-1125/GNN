@@ -1,0 +1,98 @@
+{
+  "fingerprint": "c7a966f26d0abadf",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=20",
+    "split": 2,
+    "seed": 43,
+    "k": 20,
+    "method_id": "M08",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    }
+  },
+  "setting_info": {
+    "k": 20,
+    "num_edges": 129084,
+    "edge_homophily": 0.9181
+  },
+  "metrics": {
+    "accuracy": 91.49,
+    "macro_f1": 52.92,
+    "macro_recall": 52.84,
+    "macro_precision": 53.01,
+    "weighted_f1": 91.36,
+    "gmean_original": 30.93,
+    "gmean_nonzero": 30.93,
+    "per_class_recall": {
+      "No stroke": 95.68,
+      "Stroke": 10.0
+    },
+    "per_class_precision": {
+      "No stroke": 95.38,
+      "Stroke": 10.64
+    },
+    "per_class_f1": {
+      "No stroke": 95.53,
+      "Stroke": 10.31
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        930,
+        42
+      ],
+      [
+        45,
+        5
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M08",
+    "method": "SMOTE-GCN",
+    "group": "Sampling",
+    "seed": 43,
+    "train_time_s": 16.35,
+    "peak_mem_mb": 227.4,
+    "selected_epoch": 128,
+    "epochs_run": 178,
+    "best_val_f1": 58.69,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 16.37,
+  "timestamp": "2026-11-17T02:21:47"
+}

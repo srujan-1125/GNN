@@ -1,0 +1,98 @@
+{
+  "fingerprint": "3dd36770acb5bed9",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=3",
+    "split": 1,
+    "seed": 42,
+    "k": 3,
+    "method_id": "M10",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    }
+  },
+  "setting_info": {
+    "k": 3,
+    "num_edges": 20392,
+    "edge_homophily": 0.9162
+  },
+  "metrics": {
+    "accuracy": 87.96,
+    "macro_f1": 57.57,
+    "macro_recall": 62.37,
+    "macro_precision": 56.14,
+    "weighted_f1": 89.97,
+    "gmean_original": 55.54,
+    "gmean_nonzero": 55.54,
+    "per_class_recall": {
+      "No stroke": 90.74,
+      "Stroke": 34.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.39,
+      "Stroke": 15.89
+    },
+    "per_class_f1": {
+      "No stroke": 93.48,
+      "Stroke": 21.66
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        882,
+        90
+      ],
+      [
+        33,
+        17
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M10",
+    "method": "GraphENS",
+    "group": "Graph Imbalance",
+    "seed": 42,
+    "train_time_s": 4.01,
+    "peak_mem_mb": 61.65,
+    "selected_epoch": 17,
+    "epochs_run": 100,
+    "best_val_f1": 60.65,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 4.02,
+  "timestamp": "2026-11-17T00:17:28"
+}

@@ -1,0 +1,98 @@
+{
+  "fingerprint": "32dc679c0da4a527",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=3",
+    "split": 0,
+    "seed": 42,
+    "k": 3,
+    "method_id": "M10",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    }
+  },
+  "setting_info": {
+    "k": 3,
+    "num_edges": 20392,
+    "edge_homophily": 0.9162
+  },
+  "metrics": {
+    "accuracy": 84.64,
+    "macro_f1": 57.8,
+    "macro_recall": 68.21,
+    "macro_precision": 56.52,
+    "weighted_f1": 88.16,
+    "gmean_original": 65.73,
+    "gmean_nonzero": 65.73,
+    "per_class_recall": {
+      "No stroke": 86.42,
+      "Stroke": 50.0
+    },
+    "per_class_precision": {
+      "No stroke": 97.11,
+      "Stroke": 15.92
+    },
+    "per_class_f1": {
+      "No stroke": 91.45,
+      "Stroke": 24.15
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        840,
+        132
+      ],
+      [
+        25,
+        25
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M10",
+    "method": "GraphENS",
+    "group": "Graph Imbalance",
+    "seed": 42,
+    "train_time_s": 4.06,
+    "peak_mem_mb": 62.19,
+    "selected_epoch": 18,
+    "epochs_run": 100,
+    "best_val_f1": 56.16,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 4.08,
+  "timestamp": "2026-11-16T12:12:02"
+}

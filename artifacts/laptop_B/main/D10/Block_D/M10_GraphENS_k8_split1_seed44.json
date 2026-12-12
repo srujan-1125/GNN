@@ -1,0 +1,98 @@
+{
+  "fingerprint": "49cfc90a3ae0c486",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=8",
+    "split": 1,
+    "seed": 44,
+    "k": 8,
+    "method_id": "M10",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    }
+  },
+  "setting_info": {
+    "k": 8,
+    "num_edges": 52686,
+    "edge_homophily": 0.9177
+  },
+  "metrics": {
+    "accuracy": 89.04,
+    "macro_f1": 56.48,
+    "macro_recall": 59.14,
+    "macro_precision": 55.41,
+    "weighted_f1": 90.44,
+    "gmean_original": 48.98,
+    "gmean_nonzero": 48.98,
+    "per_class_recall": {
+      "No stroke": 92.28,
+      "Stroke": 26.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.04,
+      "Stroke": 14.77
+    },
+    "per_class_f1": {
+      "No stroke": 94.12,
+      "Stroke": 18.84
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        897,
+        75
+      ],
+      [
+        37,
+        13
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M10",
+    "method": "GraphENS",
+    "group": "Graph Imbalance",
+    "seed": 44,
+    "train_time_s": 6.4,
+    "peak_mem_mb": 109.97,
+    "selected_epoch": 16,
+    "epochs_run": 100,
+    "best_val_f1": 62.5,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 6.41,
+  "timestamp": "2026-11-17T00:28:00"
+}

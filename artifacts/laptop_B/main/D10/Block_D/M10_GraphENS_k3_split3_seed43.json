@@ -1,0 +1,98 @@
+{
+  "fingerprint": "3bd4b32c3b029f06",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=3",
+    "split": 3,
+    "seed": 43,
+    "k": 3,
+    "method_id": "M10",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    }
+  },
+  "setting_info": {
+    "k": 3,
+    "num_edges": 20392,
+    "edge_homophily": 0.9162
+  },
+  "metrics": {
+    "accuracy": 82.09,
+    "macro_f1": 55.68,
+    "macro_recall": 66.87,
+    "macro_precision": 55.34,
+    "weighted_f1": 86.55,
+    "gmean_original": 64.71,
+    "gmean_nonzero": 64.71,
+    "per_class_recall": {
+      "No stroke": 83.74,
+      "Stroke": 50.0
+    },
+    "per_class_precision": {
+      "No stroke": 97.02,
+      "Stroke": 13.66
+    },
+    "per_class_f1": {
+      "No stroke": 89.9,
+      "Stroke": 21.46
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        814,
+        158
+      ],
+      [
+        25,
+        25
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M10",
+    "method": "GraphENS",
+    "group": "Graph Imbalance",
+    "seed": 43,
+    "train_time_s": 5.39,
+    "peak_mem_mb": 62.46,
+    "selected_epoch": 86,
+    "epochs_run": 136,
+    "best_val_f1": 62.76,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 5.41,
+  "timestamp": "2026-11-17T03:38:58"
+}

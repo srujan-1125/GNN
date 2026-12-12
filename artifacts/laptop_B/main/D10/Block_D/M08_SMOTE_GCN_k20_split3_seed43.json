@@ -1,0 +1,98 @@
+{
+  "fingerprint": "409fd9f27d77ae6b",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=20",
+    "split": 3,
+    "seed": 43,
+    "k": 20,
+    "method_id": "M08",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    }
+  },
+  "setting_info": {
+    "k": 20,
+    "num_edges": 129084,
+    "edge_homophily": 0.9181
+  },
+  "metrics": {
+    "accuracy": 80.82,
+    "macro_f1": 54.71,
+    "macro_recall": 66.2,
+    "macro_precision": 54.86,
+    "weighted_f1": 85.73,
+    "gmean_original": 64.19,
+    "gmean_nonzero": 64.19,
+    "per_class_recall": {
+      "No stroke": 82.41,
+      "Stroke": 50.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.97,
+      "Stroke": 12.76
+    },
+    "per_class_f1": {
+      "No stroke": 89.1,
+      "Stroke": 20.33
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        801,
+        171
+      ],
+      [
+        25,
+        25
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M08",
+    "method": "SMOTE-GCN",
+    "group": "Sampling",
+    "seed": 43,
+    "train_time_s": 9.16,
+    "peak_mem_mb": 227.39,
+    "selected_epoch": 4,
+    "epochs_run": 100,
+    "best_val_f1": 59.07,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 9.18,
+  "timestamp": "2026-11-17T04:00:13"
+}

@@ -1,0 +1,98 @@
+{
+  "fingerprint": "5fca6a67a76f6b16",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_D",
+    "setting": "k=3",
+    "split": 1,
+    "seed": 43,
+    "k": 3,
+    "method_id": "M10",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    }
+  },
+  "setting_info": {
+    "k": 3,
+    "num_edges": 20392,
+    "edge_homophily": 0.9162
+  },
+  "metrics": {
+    "accuracy": 84.93,
+    "macro_f1": 57.7,
+    "macro_recall": 67.42,
+    "macro_precision": 56.4,
+    "weighted_f1": 88.32,
+    "gmean_original": 64.56,
+    "gmean_nonzero": 64.56,
+    "per_class_recall": {
+      "No stroke": 86.83,
+      "Stroke": 48.0
+    },
+    "per_class_precision": {
+      "No stroke": 97.01,
+      "Stroke": 15.79
+    },
+    "per_class_f1": {
+      "No stroke": 91.64,
+      "Stroke": 23.76
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        844,
+        128
+      ],
+      [
+        26,
+        24
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M10",
+    "method": "GraphENS",
+    "group": "Graph Imbalance",
+    "seed": 43,
+    "train_time_s": 5.28,
+    "peak_mem_mb": 61.69,
+    "selected_epoch": 82,
+    "epochs_run": 132,
+    "best_val_f1": 60.81,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    },
+    "diagnostics": {
+      "synthetic_nodes": 1186,
+      "synthetic_per_class": [
+        0,
+        1186
+      ]
+    }
+  },
+  "duration_s": 5.29,
+  "timestamp": "2026-11-17T00:18:30"
+}
