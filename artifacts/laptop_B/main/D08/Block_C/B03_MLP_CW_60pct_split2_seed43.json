@@ -1,0 +1,134 @@
+{
+  "fingerprint": "1d39776baad91483",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_C",
+    "setting": "60%",
+    "split": 2,
+    "seed": 43,
+    "k": 8,
+    "method_id": "B03",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.6,
+    "labeled_total": 2974,
+    "class_counts": {
+      "0": 1171,
+      "1": 538,
+      "2": 783,
+      "3": 391,
+      "4": 91
+    },
+    "seed": 43
+  },
+  "metrics": {
+    "accuracy": 52.36,
+    "macro_f1": 50.9,
+    "macro_recall": 52.63,
+    "macro_precision": 50.06,
+    "weighted_f1": 52.76,
+    "gmean_original": 51.18,
+    "gmean_nonzero": 51.18,
+    "per_class_recall": {
+      "KL0": 65.23,
+      "KL1": 36.45,
+      "KL2": 43.45,
+      "KL3": 50.0,
+      "KL4": 68.0
+    },
+    "per_class_precision": {
+      "KL0": 66.46,
+      "KL1": 28.76,
+      "KL2": 54.47,
+      "KL3": 49.1,
+      "KL4": 51.52
+    },
+    "per_class_f1": {
+      "KL0": 65.84,
+      "KL1": 32.15,
+      "KL2": 48.34,
+      "KL3": 49.55,
+      "KL4": 58.62
+    },
+    "support": {
+      "KL0": 650,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 218,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        424,
+        152,
+        58,
+        15,
+        1
+      ],
+      [
+        130,
+        109,
+        45,
+        15,
+        0
+      ],
+      [
+        69,
+        100,
+        189,
+        69,
+        8
+      ],
+      [
+        15,
+        18,
+        53,
+        109,
+        23
+      ],
+      [
+        0,
+        0,
+        2,
+        14,
+        34
+      ]
+    ],
+    "roc_auc": 81.82,
+    "pr_auc": 53.28,
+    "method_id": "B03",
+    "method": "MLP + Class-Weighted CE",
+    "group": "Reference (no graph)",
+    "seed": 43,
+    "train_time_s": 2.04,
+    "peak_mem_mb": 50.98,
+    "selected_epoch": 147,
+    "epochs_run": 197,
+    "best_val_f1": 50.72,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 2.06,
+  "timestamp": "2026-11-17T23:28:00"
+}

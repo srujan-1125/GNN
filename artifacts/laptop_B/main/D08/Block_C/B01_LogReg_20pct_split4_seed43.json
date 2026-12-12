@@ -1,0 +1,146 @@
+{
+  "fingerprint": "cb7f2c4c73e15a03",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_C",
+    "setting": "20%",
+    "split": 4,
+    "seed": 43,
+    "k": 8,
+    "method_id": "B01",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "C_grid": [
+        0.1,
+        1.0,
+        10.0
+      ]
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.2,
+    "labeled_total": 990,
+    "class_counts": {
+      "0": 390,
+      "1": 179,
+      "2": 261,
+      "3": 130,
+      "4": 30
+    },
+    "seed": 43
+  },
+  "metrics": {
+    "accuracy": 44.73,
+    "macro_f1": 40.68,
+    "macro_recall": 43.78,
+    "macro_precision": 39.31,
+    "weighted_f1": 45.14,
+    "gmean_original": 41.48,
+    "gmean_nonzero": 41.48,
+    "per_class_recall": {
+      "KL0": 58.99,
+      "KL1": 22.74,
+      "KL2": 38.62,
+      "KL3": 41.67,
+      "KL4": 56.86
+    },
+    "per_class_precision": {
+      "KL0": 62.34,
+      "KL1": 20.67,
+      "KL2": 44.21,
+      "KL3": 38.79,
+      "KL4": 30.53
+    },
+    "per_class_f1": {
+      "KL0": 60.62,
+      "KL1": 21.66,
+      "KL2": 41.23,
+      "KL3": 40.18,
+      "KL4": 39.73
+    },
+    "support": {
+      "KL0": 651,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 216,
+      "KL4": 51
+    },
+    "confusion_matrix": [
+      [
+        384,
+        149,
+        78,
+        30,
+        10
+      ],
+      [
+        136,
+        68,
+        75,
+        17,
+        3
+      ],
+      [
+        78,
+        93,
+        168,
+        78,
+        18
+      ],
+      [
+        18,
+        19,
+        54,
+        90,
+        35
+      ],
+      [
+        0,
+        0,
+        5,
+        17,
+        29
+      ]
+    ],
+    "roc_auc": 76.32,
+    "pr_auc": 40.34,
+    "method_id": "B01",
+    "method": "LogReg (balanced)",
+    "group": "Reference (no graph)",
+    "seed": 43,
+    "train_time_s": 0.23,
+    "peak_mem_mb": 0.0,
+    "selected_epoch": 0,
+    "epochs_run": 0,
+    "best_val_f1": 43.82,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "C_grid": [
+        0.1,
+        1.0,
+        10.0
+      ]
+    },
+    "diagnostics": {
+      "selected_C": 10.0
+    }
+  },
+  "duration_s": 0.24,
+  "timestamp": "2026-11-18T20:30:18"
+}
