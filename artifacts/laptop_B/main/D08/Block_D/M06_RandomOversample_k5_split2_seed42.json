@@ -1,0 +1,131 @@
+{
+  "fingerprint": "761eb0d9e1e36b4f",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_D",
+    "setting": "k=5",
+    "split": 2,
+    "seed": 42,
+    "k": 5,
+    "method_id": "M06",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0
+    }
+  },
+  "setting_info": {
+    "k": 5,
+    "num_edges": 67286,
+    "edge_homophily": 0.3692
+  },
+  "metrics": {
+    "accuracy": 43.22,
+    "macro_f1": 40.0,
+    "macro_recall": 43.19,
+    "macro_precision": 39.63,
+    "weighted_f1": 43.92,
+    "gmean_original": 42.08,
+    "gmean_nonzero": 42.08,
+    "per_class_recall": {
+      "KL0": 53.23,
+      "KL1": 40.8,
+      "KL2": 34.25,
+      "KL3": 31.65,
+      "KL4": 56.0
+    },
+    "per_class_precision": {
+      "KL0": 59.76,
+      "KL1": 26.18,
+      "KL2": 45.57,
+      "KL3": 37.5,
+      "KL4": 29.17
+    },
+    "per_class_f1": {
+      "KL0": 56.31,
+      "KL1": 31.9,
+      "KL2": 39.11,
+      "KL3": 34.33,
+      "KL4": 38.36
+    },
+    "support": {
+      "KL0": 650,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 218,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        346,
+        206,
+        75,
+        23,
+        0
+      ],
+      [
+        106,
+        122,
+        55,
+        14,
+        2
+      ],
+      [
+        96,
+        102,
+        149,
+        68,
+        20
+      ],
+      [
+        29,
+        33,
+        41,
+        69,
+        46
+      ],
+      [
+        2,
+        3,
+        7,
+        10,
+        28
+      ]
+    ],
+    "roc_auc": 75.62,
+    "pr_auc": 42.07,
+    "method_id": "M06",
+    "method": "Random Oversampling",
+    "group": "Sampling",
+    "seed": 42,
+    "train_time_s": 9.89,
+    "peak_mem_mb": 121.23,
+    "selected_epoch": 145,
+    "epochs_run": 195,
+    "best_val_f1": 41.84,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0
+    },
+    "diagnostics": {
+      "oversampled_train_size": 4185
+    }
+  },
+  "duration_s": 9.92,
+  "timestamp": "2026-11-18T00:15:26"
+}
