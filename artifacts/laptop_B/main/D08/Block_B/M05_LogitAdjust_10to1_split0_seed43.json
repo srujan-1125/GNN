@@ -1,0 +1,141 @@
+{
+  "fingerprint": "2e1b1daf025e44dd",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_B",
+    "setting": "10:1",
+    "split": 0,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M05",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "tau": 0.5
+    }
+  },
+  "setting_info": {
+    "setting": "10:1",
+    "requested_ratio": 10.0,
+    "realized_ratio": 9.95,
+    "labeled_budget_target": 1974,
+    "labeled_total": 1974,
+    "class_counts": {
+      "0": 915,
+      "1": 289,
+      "2": 515,
+      "3": 163,
+      "4": 92
+    },
+    "infeasible_ratios": {},
+    "seed": 43,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 48.12,
+    "macro_f1": 37.18,
+    "macro_recall": 41.52,
+    "macro_precision": 38.87,
+    "weighted_f1": 42.68,
+    "gmean_original": 27.09,
+    "gmean_nonzero": 27.09,
+    "per_class_recall": {
+      "KL0": 81.08,
+      "KL1": 3.34,
+      "KL2": 41.61,
+      "KL3": 21.56,
+      "KL4": 60.0
+    },
+    "per_class_precision": {
+      "KL0": 55.24,
+      "KL1": 25.64,
+      "KL2": 40.67,
+      "KL3": 34.81,
+      "KL4": 37.97
+    },
+    "per_class_f1": {
+      "KL0": 65.71,
+      "KL1": 5.92,
+      "KL2": 41.14,
+      "KL3": 26.63,
+      "KL4": 46.51
+    },
+    "support": {
+      "KL0": 650,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 218,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        527,
+        15,
+        91,
+        16,
+        1
+      ],
+      [
+        198,
+        10,
+        79,
+        11,
+        1
+      ],
+      [
+        177,
+        12,
+        181,
+        47,
+        18
+      ],
+      [
+        51,
+        2,
+        89,
+        47,
+        29
+      ],
+      [
+        1,
+        0,
+        5,
+        14,
+        30
+      ]
+    ],
+    "roc_auc": 75.17,
+    "pr_auc": 42.8,
+    "method_id": "M05",
+    "method": "Logit Adjustment",
+    "group": "Cost-Sensitive",
+    "seed": 43,
+    "train_time_s": 20.1,
+    "peak_mem_mb": 161.05,
+    "selected_epoch": 292,
+    "epochs_run": 300,
+    "best_val_f1": 39.97,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "tau": 0.5
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 20.13,
+  "timestamp": "2026-11-17T06:30:43"
+}

@@ -1,0 +1,139 @@
+{
+  "fingerprint": "9877b23a67e69302",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_B",
+    "setting": "10:1",
+    "split": 3,
+    "seed": 42,
+    "k": 8,
+    "method_id": "M02",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    }
+  },
+  "setting_info": {
+    "setting": "10:1",
+    "requested_ratio": 10.0,
+    "realized_ratio": 9.99,
+    "labeled_budget_target": 1961,
+    "labeled_total": 1961,
+    "class_counts": {
+      "0": 909,
+      "1": 288,
+      "2": 511,
+      "3": 162,
+      "4": 91
+    },
+    "infeasible_ratios": {},
+    "seed": 42,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 43.28,
+    "macro_f1": 37.81,
+    "macro_recall": 40.32,
+    "macro_precision": 37.59,
+    "weighted_f1": 42.66,
+    "gmean_original": 37.59,
+    "gmean_nonzero": 37.59,
+    "per_class_recall": {
+      "KL0": 64.67,
+      "KL1": 32.44,
+      "KL2": 26.21,
+      "KL3": 26.27,
+      "KL4": 52.0
+    },
+    "per_class_precision": {
+      "KL0": 57.83,
+      "KL1": 24.74,
+      "KL2": 44.36,
+      "KL3": 29.69,
+      "KL4": 31.33
+    },
+    "per_class_f1": {
+      "KL0": 61.06,
+      "KL1": 28.08,
+      "KL2": 32.95,
+      "KL3": 27.87,
+      "KL4": 39.1
+    },
+    "support": {
+      "KL0": 651,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 217,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        421,
+        156,
+        48,
+        24,
+        2
+      ],
+      [
+        153,
+        97,
+        30,
+        19,
+        0
+      ],
+      [
+        115,
+        112,
+        114,
+        72,
+        22
+      ],
+      [
+        39,
+        27,
+        61,
+        57,
+        33
+      ],
+      [
+        0,
+        0,
+        4,
+        20,
+        26
+      ]
+    ],
+    "roc_auc": 74.92,
+    "pr_auc": 39.71,
+    "method_id": "M02",
+    "method": "Class-Weighted CE",
+    "group": "Cost-Sensitive",
+    "seed": 42,
+    "train_time_s": 12.46,
+    "peak_mem_mb": 161.05,
+    "selected_epoch": 136,
+    "epochs_run": 186,
+    "best_val_f1": 36.85,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 12.48,
+  "timestamp": "2026-11-18T03:25:48"
+}

@@ -1,0 +1,141 @@
+{
+  "fingerprint": "dfa08e48c4ea4539",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_B",
+    "setting": "20:1",
+    "split": 2,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M03",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "gamma": 2.0
+    }
+  },
+  "setting_info": {
+    "setting": "20:1",
+    "requested_ratio": 20.0,
+    "realized_ratio": 20.11,
+    "labeled_budget_target": 1974,
+    "labeled_total": 1974,
+    "class_counts": {
+      "0": 1066,
+      "1": 238,
+      "2": 504,
+      "3": 113,
+      "4": 53
+    },
+    "infeasible_ratios": {},
+    "seed": 43,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 49.09,
+    "macro_f1": 33.56,
+    "macro_recall": 37.86,
+    "macro_precision": 38.22,
+    "weighted_f1": 40.78,
+    "gmean_original": 0.0,
+    "gmean_nonzero": 32.18,
+    "per_class_recall": {
+      "KL0": 81.69,
+      "KL1": 0.0,
+      "KL2": 56.55,
+      "KL3": 5.05,
+      "KL4": 46.0
+    },
+    "per_class_precision": {
+      "KL0": 54.52,
+      "KL1": 0.0,
+      "KL2": 40.59,
+      "KL3": 50.0,
+      "KL4": 46.0
+    },
+    "per_class_f1": {
+      "KL0": 65.39,
+      "KL1": 0.0,
+      "KL2": 47.26,
+      "KL3": 9.17,
+      "KL4": 46.0
+    },
+    "support": {
+      "KL0": 650,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 218,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        531,
+        0,
+        119,
+        0,
+        0
+      ],
+      [
+        210,
+        0,
+        89,
+        0,
+        0
+      ],
+      [
+        170,
+        0,
+        246,
+        9,
+        10
+      ],
+      [
+        59,
+        0,
+        131,
+        11,
+        17
+      ],
+      [
+        4,
+        0,
+        21,
+        2,
+        23
+      ]
+    ],
+    "roc_auc": 76.0,
+    "pr_auc": 41.84,
+    "method_id": "M03",
+    "method": "Focal Loss",
+    "group": "Cost-Sensitive",
+    "seed": 43,
+    "train_time_s": 17.69,
+    "peak_mem_mb": 161.05,
+    "selected_epoch": 213,
+    "epochs_run": 263,
+    "best_val_f1": 32.78,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "gamma": 2.0
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 17.72,
+  "timestamp": "2026-11-17T20:50:43"
+}
