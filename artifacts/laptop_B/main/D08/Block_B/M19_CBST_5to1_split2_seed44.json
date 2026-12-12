@@ -1,0 +1,169 @@
+{
+  "fingerprint": "1cc59cda8e186ebc",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_B",
+    "setting": "5:1",
+    "split": 2,
+    "seed": 44,
+    "k": 8,
+    "method_id": "M19",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 15,
+      "pseudo_weight": 0.5,
+      "p_start": 0.2,
+      "p_end": 0.5
+    }
+  },
+  "setting_info": {
+    "setting": "5:1",
+    "requested_ratio": 5.0,
+    "realized_ratio": 5.0,
+    "labeled_budget_target": 1974,
+    "labeled_total": 1974,
+    "class_counts": {
+      "0": 755,
+      "1": 337,
+      "2": 505,
+      "3": 226,
+      "4": 151
+    },
+    "infeasible_ratios": {},
+    "seed": 44,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 49.03,
+    "macro_f1": 34.5,
+    "macro_recall": 40.19,
+    "macro_precision": 40.26,
+    "weighted_f1": 42.17,
+    "gmean_original": 22.11,
+    "gmean_nonzero": 22.11,
+    "per_class_recall": {
+      "KL0": 81.69,
+      "KL1": 2.34,
+      "KL2": 51.26,
+      "KL3": 9.63,
+      "KL4": 56.0
+    },
+    "per_class_precision": {
+      "KL0": 54.86,
+      "KL1": 31.82,
+      "KL2": 42.8,
+      "KL3": 40.38,
+      "KL4": 31.46
+    },
+    "per_class_f1": {
+      "KL0": 65.64,
+      "KL1": 4.36,
+      "KL2": 46.65,
+      "KL3": 15.56,
+      "KL4": 40.29
+    },
+    "support": {
+      "KL0": 650,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 218,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        531,
+        5,
+        104,
+        9,
+        1
+      ],
+      [
+        207,
+        7,
+        81,
+        3,
+        1
+      ],
+      [
+        168,
+        9,
+        223,
+        17,
+        18
+      ],
+      [
+        58,
+        0,
+        98,
+        21,
+        41
+      ],
+      [
+        4,
+        1,
+        15,
+        2,
+        28
+      ]
+    ],
+    "roc_auc": 75.95,
+    "pr_auc": 42.15,
+    "method_id": "M19",
+    "method": "CBST",
+    "group": "Semi-Supervised",
+    "seed": 44,
+    "train_time_s": 21.76,
+    "peak_mem_mb": 161.05,
+    "selected_epoch": 284,
+    "epochs_run": 300,
+    "best_val_f1": 34.63,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 15,
+      "pseudo_weight": 0.5,
+      "p_start": 0.2,
+      "p_end": 0.5
+    },
+    "diagnostics": {
+      "pseudo_accepted": 1441,
+      "pseudo_per_class": [
+        901,
+        15,
+        422,
+        45,
+        58
+      ],
+      "pseudo_label_accuracy": 0.5468424558639526,
+      "p": 0.483,
+      "cumulative": {
+        "accepted_total": 298084,
+        "accepted_per_class": [
+          186134,
+          1435,
+          93617,
+          4842,
+          12056
+        ],
+        "epochs_with_pseudo": 285
+      }
+    }
+  },
+  "duration_s": 21.78,
+  "timestamp": "2026-11-17T20:18:18"
+}
