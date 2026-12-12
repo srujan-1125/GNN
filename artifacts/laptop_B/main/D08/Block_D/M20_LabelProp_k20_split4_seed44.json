@@ -1,0 +1,143 @@
+{
+  "fingerprint": "48baa923ea9b4719",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_D",
+    "setting": "k=20",
+    "split": 4,
+    "seed": 44,
+    "k": 20,
+    "method_id": "M20",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "alpha_grid": [
+        0.5,
+        0.7,
+        0.85,
+        0.95
+      ],
+      "iters": 50
+    }
+  },
+  "setting_info": {
+    "k": 20,
+    "num_edges": 263644,
+    "edge_homophily": 0.3524
+  },
+  "metrics": {
+    "accuracy": 43.04,
+    "macro_f1": 30.12,
+    "macro_recall": 30.05,
+    "macro_precision": 35.92,
+    "weighted_f1": 38.39,
+    "gmean_original": 21.48,
+    "gmean_nonzero": 21.48,
+    "per_class_recall": {
+      "KL0": 75.27,
+      "KL1": 7.36,
+      "KL2": 37.47,
+      "KL3": 12.5,
+      "KL4": 17.65
+    },
+    "per_class_precision": {
+      "KL0": 49.1,
+      "KL1": 18.33,
+      "KL2": 38.26,
+      "KL3": 31.03,
+      "KL4": 42.86
+    },
+    "per_class_f1": {
+      "KL0": 59.43,
+      "KL1": 10.5,
+      "KL2": 37.86,
+      "KL3": 17.82,
+      "KL4": 25.0
+    },
+    "support": {
+      "KL0": 651,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 216,
+      "KL4": 51
+    },
+    "confusion_matrix": [
+      [
+        490,
+        50,
+        100,
+        11,
+        0
+      ],
+      [
+        202,
+        22,
+        68,
+        7,
+        0
+      ],
+      [
+        207,
+        30,
+        163,
+        33,
+        2
+      ],
+      [
+        88,
+        13,
+        78,
+        27,
+        10
+      ],
+      [
+        11,
+        5,
+        17,
+        9,
+        9
+      ]
+    ],
+    "roc_auc": 68.67,
+    "pr_auc": 32.64,
+    "method_id": "M20",
+    "method": "Label Propagation",
+    "group": "Baseline",
+    "seed": 44,
+    "train_time_s": 0.36,
+    "peak_mem_mb": 319.6,
+    "selected_epoch": 0,
+    "epochs_run": 0,
+    "best_val_f1": 31.07,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "alpha_grid": [
+        0.5,
+        0.7,
+        0.85,
+        0.95
+      ],
+      "iters": 50
+    },
+    "diagnostics": {
+      "selected_alpha": 0.5
+    }
+  },
+  "duration_s": 0.38,
+  "timestamp": "2026-11-18T23:58:48"
+}
