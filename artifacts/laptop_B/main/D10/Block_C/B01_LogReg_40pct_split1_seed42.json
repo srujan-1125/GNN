@@ -1,0 +1,104 @@
+{
+  "fingerprint": "246222bb08cd804c",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_C",
+    "setting": "40%",
+    "split": 1,
+    "seed": 42,
+    "k": 8,
+    "method_id": "B01",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "C_grid": [
+        0.1,
+        1.0,
+        10.0
+      ]
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.4,
+    "labeled_total": 1227,
+    "class_counts": {
+      "0": 1167,
+      "1": 60
+    },
+    "seed": 42
+  },
+  "metrics": {
+    "accuracy": 75.15,
+    "macro_f1": 53.65,
+    "macro_recall": 73.65,
+    "macro_precision": 55.58,
+    "weighted_f1": 82.13,
+    "gmean_original": 73.64,
+    "gmean_nonzero": 73.64,
+    "per_class_recall": {
+      "No stroke": 75.31,
+      "Stroke": 72.0
+    },
+    "per_class_precision": {
+      "No stroke": 98.12,
+      "Stroke": 13.04
+    },
+    "per_class_f1": {
+      "No stroke": 85.22,
+      "Stroke": 22.09
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        732,
+        240
+      ],
+      [
+        14,
+        36
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "B01",
+    "method": "LogReg (balanced)",
+    "group": "Reference (no graph)",
+    "seed": 42,
+    "train_time_s": 0.02,
+    "peak_mem_mb": 0.0,
+    "selected_epoch": 0,
+    "epochs_run": 0,
+    "best_val_f1": 55.83,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "C_grid": [
+        0.1,
+        1.0,
+        10.0
+      ]
+    },
+    "diagnostics": {
+      "selected_C": 10.0
+    }
+  },
+  "duration_s": 0.03,
+  "timestamp": "2026-11-17T00:03:16"
+}

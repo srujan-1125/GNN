@@ -1,0 +1,94 @@
+{
+  "fingerprint": "0c3cae17c6c4dbb8",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_C",
+    "setting": "10%",
+    "split": 4,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M03",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.005,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "gamma": 2.0
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.1,
+    "labeled_total": 307,
+    "class_counts": {
+      "0": 292,
+      "1": 15
+    },
+    "seed": 43
+  },
+  "metrics": {
+    "accuracy": 94.03,
+    "macro_f1": 55.5,
+    "macro_recall": 54.23,
+    "macro_precision": 59.16,
+    "weighted_f1": 92.94,
+    "gmean_original": 31.66,
+    "gmean_nonzero": 31.66,
+    "per_class_recall": {
+      "No stroke": 98.25,
+      "Stroke": 10.2
+    },
+    "per_class_precision": {
+      "No stroke": 95.6,
+      "Stroke": 22.73
+    },
+    "per_class_f1": {
+      "No stroke": 96.91,
+      "Stroke": 14.08
+    },
+    "support": {
+      "No stroke": 973,
+      "Stroke": 49
+    },
+    "confusion_matrix": [
+      [
+        956,
+        17
+      ],
+      [
+        44,
+        5
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M03",
+    "method": "Focal Loss",
+    "group": "Cost-Sensitive",
+    "seed": 43,
+    "train_time_s": 3.45,
+    "peak_mem_mb": 80.22,
+    "selected_epoch": 2,
+    "epochs_run": 100,
+    "best_val_f1": 52.17,
+    "hparams": {
+      "lr": 0.005,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "gamma": 2.0
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 3.46,
+  "timestamp": "2026-11-17T04:51:48"
+}
