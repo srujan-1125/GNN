@@ -1,0 +1,97 @@
+{
+  "fingerprint": "30dd7e0a5dccbea4",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "Natural",
+    "split": 3,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M12",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    }
+  },
+  "setting_info": {
+    "setting": "Natural",
+    "requested_ratio": null,
+    "realized_ratio": 19.43,
+    "labeled_budget_target": 899,
+    "labeled_total": 899,
+    "class_counts": {
+      "0": 855,
+      "1": 44
+    },
+    "infeasible_ratios": {},
+    "seed": 43,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 87.48,
+    "macro_f1": 55.58,
+    "macro_recall": 59.27,
+    "macro_precision": 54.64,
+    "weighted_f1": 89.54,
+    "gmean_original": 50.35,
+    "gmean_nonzero": 50.35,
+    "per_class_recall": {
+      "No stroke": 90.53,
+      "Stroke": 28.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.07,
+      "Stroke": 13.21
+    },
+    "per_class_f1": {
+      "No stroke": 93.22,
+      "Stroke": 17.95
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        880,
+        92
+      ],
+      [
+        36,
+        14
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M12",
+    "method": "GAT",
+    "group": "Architecture",
+    "seed": 43,
+    "train_time_s": 5.01,
+    "peak_mem_mb": 138.59,
+    "selected_epoch": 4,
+    "epochs_run": 100,
+    "best_val_f1": 58.44,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 5.02,
+  "timestamp": "2026-11-17T02:35:36"
+}

@@ -1,0 +1,97 @@
+{
+  "fingerprint": "ce054f3c1f1b3a40",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "100:1",
+    "split": 1,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M12",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    }
+  },
+  "setting_info": {
+    "setting": "100:1",
+    "requested_ratio": 100.0,
+    "realized_ratio": 98.22,
+    "labeled_budget_target": 893,
+    "labeled_total": 893,
+    "class_counts": {
+      "0": 884,
+      "1": 9
+    },
+    "infeasible_ratios": {},
+    "seed": 43,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 89.24,
+    "macro_f1": 52.78,
+    "macro_recall": 53.55,
+    "macro_precision": 52.46,
+    "weighted_f1": 90.21,
+    "gmean_original": 36.1,
+    "gmean_nonzero": 36.1,
+    "per_class_recall": {
+      "No stroke": 93.11,
+      "Stroke": 14.0
+    },
+    "per_class_precision": {
+      "No stroke": 95.46,
+      "Stroke": 9.46
+    },
+    "per_class_f1": {
+      "No stroke": 94.27,
+      "Stroke": 11.29
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        905,
+        67
+      ],
+      [
+        43,
+        7
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M12",
+    "method": "GAT",
+    "group": "Architecture",
+    "seed": 43,
+    "train_time_s": 1.47,
+    "peak_mem_mb": 138.59,
+    "selected_epoch": 5,
+    "epochs_run": 100,
+    "best_val_f1": 59.92,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 1.48,
+  "timestamp": "2026-11-16T23:48:04"
+}

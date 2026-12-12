@@ -1,0 +1,107 @@
+{
+  "fingerprint": "d32379f49937d40d",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "20:1",
+    "split": 3,
+    "seed": 44,
+    "k": 8,
+    "method_id": "M08",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    }
+  },
+  "setting_info": {
+    "setting": "20:1",
+    "requested_ratio": 20.0,
+    "realized_ratio": 19.91,
+    "labeled_budget_target": 899,
+    "labeled_total": 899,
+    "class_counts": {
+      "0": 856,
+      "1": 43
+    },
+    "infeasible_ratios": {},
+    "seed": 44,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 83.66,
+    "macro_f1": 56.6,
+    "macro_recall": 66.75,
+    "macro_precision": 55.76,
+    "weighted_f1": 87.52,
+    "gmean_original": 64.06,
+    "gmean_nonzero": 64.06,
+    "per_class_recall": {
+      "No stroke": 85.49,
+      "Stroke": 48.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.97,
+      "Stroke": 14.55
+    },
+    "per_class_f1": {
+      "No stroke": 90.87,
+      "Stroke": 22.33
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        831,
+        141
+      ],
+      [
+        26,
+        24
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M08",
+    "method": "SMOTE-GCN",
+    "group": "Sampling",
+    "seed": 44,
+    "train_time_s": 4.13,
+    "peak_mem_mb": 102.1,
+    "selected_epoch": 20,
+    "epochs_run": 100,
+    "best_val_f1": 58.13,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 3
+    },
+    "diagnostics": {
+      "synthetic_nodes": 813,
+      "synthetic_per_class": [
+        0,
+        813
+      ]
+    }
+  },
+  "duration_s": 4.15,
+  "timestamp": "2026-11-17T02:53:39"
+}

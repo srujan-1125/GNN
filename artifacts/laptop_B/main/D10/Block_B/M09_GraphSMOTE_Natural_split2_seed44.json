@@ -1,0 +1,115 @@
+{
+  "fingerprint": "7b4cb9899d666287",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "Natural",
+    "split": 2,
+    "seed": 44,
+    "k": 8,
+    "method_id": "M09",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.005,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "lambda_edge": 1.0,
+      "k_edges": 8,
+      "pretrain_epochs": 50,
+      "refresh_every": 10,
+      "cand_pool": 8192
+    }
+  },
+  "setting_info": {
+    "setting": "Natural",
+    "requested_ratio": null,
+    "realized_ratio": 19.77,
+    "labeled_budget_target": 893,
+    "labeled_total": 893,
+    "class_counts": {
+      "0": 850,
+      "1": 43
+    },
+    "infeasible_ratios": {},
+    "seed": 44,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 87.87,
+    "macro_f1": 57.47,
+    "macro_recall": 62.32,
+    "macro_precision": 56.07,
+    "weighted_f1": 89.91,
+    "gmean_original": 55.51,
+    "gmean_nonzero": 55.51,
+    "per_class_recall": {
+      "No stroke": 90.64,
+      "Stroke": 34.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.39,
+      "Stroke": 15.74
+    },
+    "per_class_f1": {
+      "No stroke": 93.43,
+      "Stroke": 21.52
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        881,
+        91
+      ],
+      [
+        33,
+        17
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M09",
+    "method": "GraphSMOTE",
+    "group": "Graph Imbalance",
+    "seed": 44,
+    "train_time_s": 14.1,
+    "peak_mem_mb": 317.45,
+    "selected_epoch": 84,
+    "epochs_run": 134,
+    "best_val_f1": 55.97,
+    "hparams": {
+      "lr": 0.005,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "lambda_edge": 1.0,
+      "k_edges": 8,
+      "pretrain_epochs": 50,
+      "refresh_every": 10,
+      "cand_pool": 8192
+    },
+    "diagnostics": {
+      "synthetic_per_class": [
+        0,
+        807
+      ],
+      "k_edges": 8
+    }
+  },
+  "duration_s": 16.57,
+  "timestamp": "2026-11-17T00:54:33"
+}

@@ -1,0 +1,101 @@
+{
+  "fingerprint": "282706147e455b93",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "5:1",
+    "split": 2,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M06",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.005,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 0.5
+    }
+  },
+  "setting_info": {
+    "setting": "5:1",
+    "requested_ratio": 5.0,
+    "realized_ratio": 4.99,
+    "labeled_budget_target": 893,
+    "labeled_total": 893,
+    "class_counts": {
+      "0": 744,
+      "1": 149
+    },
+    "infeasible_ratios": {},
+    "seed": 43,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 87.38,
+    "macro_f1": 60.9,
+    "macro_recall": 70.6,
+    "macro_precision": 58.58,
+    "weighted_f1": 89.93,
+    "gmean_original": 68.1,
+    "gmean_nonzero": 68.1,
+    "per_class_recall": {
+      "No stroke": 89.2,
+      "Stroke": 52.0
+    },
+    "per_class_precision": {
+      "No stroke": 97.31,
+      "Stroke": 19.85
+    },
+    "per_class_f1": {
+      "No stroke": 93.08,
+      "Stroke": 28.73
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        867,
+        105
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M06",
+    "method": "Random Oversampling",
+    "group": "Sampling",
+    "seed": 43,
+    "train_time_s": 3.32,
+    "peak_mem_mb": 80.23,
+    "selected_epoch": 16,
+    "epochs_run": 100,
+    "best_val_f1": 57.61,
+    "hparams": {
+      "lr": 0.005,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 0.5
+    },
+    "diagnostics": {
+      "oversampled_train_size": 1116
+    }
+  },
+  "duration_s": 3.33,
+  "timestamp": "2026-11-17T00:57:28"
+}

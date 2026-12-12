@@ -1,0 +1,102 @@
+{
+  "fingerprint": "5a550a8fe15d84a3",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "100:1",
+    "split": 0,
+    "seed": 42,
+    "k": 8,
+    "method_id": "M11",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "ppr_alpha": 0.15
+    }
+  },
+  "setting_info": {
+    "setting": "100:1",
+    "requested_ratio": 100.0,
+    "realized_ratio": 98.22,
+    "labeled_budget_target": 893,
+    "labeled_total": 893,
+    "class_counts": {
+      "0": 884,
+      "1": 9
+    },
+    "infeasible_ratios": {},
+    "seed": 42,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 90.61,
+    "macro_f1": 53.08,
+    "macro_recall": 53.33,
+    "macro_precision": 52.89,
+    "weighted_f1": 90.94,
+    "gmean_original": 33.7,
+    "gmean_nonzero": 33.7,
+    "per_class_recall": {
+      "No stroke": 94.65,
+      "Stroke": 12.0
+    },
+    "per_class_precision": {
+      "No stroke": 95.44,
+      "Stroke": 10.34
+    },
+    "per_class_f1": {
+      "No stroke": 95.04,
+      "Stroke": 11.11
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        920,
+        52
+      ],
+      [
+        44,
+        6
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M11",
+    "method": "ReNode",
+    "group": "Topology Reweight",
+    "seed": 42,
+    "train_time_s": 0.94,
+    "peak_mem_mb": 80.24,
+    "selected_epoch": 2,
+    "epochs_run": 100,
+    "best_val_f1": 57.25,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "ppr_alpha": 0.15
+    },
+    "diagnostics": {
+      "renode_weight_min": 0.5,
+      "renode_weight_max": 1.5
+    }
+  },
+  "duration_s": 0.96,
+  "timestamp": "2026-11-16T11:41:45"
+}
