@@ -1,0 +1,234 @@
+{
+  "fingerprint": "12e76aa019a56753",
+  "config": {
+    "dataset": "d06_isic2019",
+    "block": "Block_B",
+    "setting": "20:1",
+    "split": 0,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M17",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 15,
+      "pseudo_weight": 0.5,
+      "unc_thresh": 0.25,
+      "conf_thresh": 0.9
+    }
+  },
+  "setting_info": {
+    "setting": "20:1",
+    "requested_ratio": 20.0,
+    "realized_ratio": 20.23,
+    "labeled_budget_target": 2472,
+    "labeled_total": 2472,
+    "class_counts": {
+      "0": 580,
+      "1": 890,
+      "2": 378,
+      "3": 161,
+      "4": 246,
+      "5": 44,
+      "6": 68,
+      "7": 105
+    },
+    "infeasible_ratios": {},
+    "seed": 43,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 60.91,
+    "macro_f1": 34.17,
+    "macro_recall": 34.65,
+    "macro_precision": 35.09,
+    "weighted_f1": 59.51,
+    "gmean_original": 0.0,
+    "gmean_nonzero": 30.1,
+    "per_class_recall": {
+      "MEL": 40.99,
+      "NV": 78.8,
+      "BCC": 73.68,
+      "AK": 13.22,
+      "BKL": 28.0,
+      "DF": 0.0,
+      "VASC": 35.29,
+      "SCC": 7.2
+    },
+    "per_class_precision": {
+      "MEL": 43.54,
+      "NV": 76.74,
+      "BCC": 53.73,
+      "AK": 20.0,
+      "BKL": 33.41,
+      "DF": 0.0,
+      "VASC": 33.33,
+      "SCC": 20.0
+    },
+    "per_class_f1": {
+      "MEL": 42.23,
+      "NV": 77.75,
+      "BCC": 62.14,
+      "AK": 15.92,
+      "BKL": 30.47,
+      "DF": 0.0,
+      "VASC": 34.29,
+      "SCC": 10.59
+    },
+    "support": {
+      "MEL": 905,
+      "NV": 2575,
+      "BCC": 665,
+      "AK": 174,
+      "BKL": 525,
+      "DF": 48,
+      "VASC": 51,
+      "SCC": 125
+    },
+    "confusion_matrix": [
+      [
+        371,
+        367,
+        77,
+        21,
+        61,
+        0,
+        4,
+        4
+      ],
+      [
+        265,
+        2029,
+        75,
+        11,
+        171,
+        1,
+        21,
+        2
+      ],
+      [
+        56,
+        46,
+        490,
+        28,
+        17,
+        2,
+        5,
+        21
+      ],
+      [
+        19,
+        10,
+        83,
+        23,
+        33,
+        0,
+        1,
+        5
+      ],
+      [
+        122,
+        139,
+        80,
+        27,
+        147,
+        1,
+        5,
+        4
+      ],
+      [
+        2,
+        22,
+        20,
+        1,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        17,
+        12,
+        0,
+        2,
+        0,
+        18,
+        0
+      ],
+      [
+        15,
+        14,
+        75,
+        4,
+        6,
+        2,
+        0,
+        9
+      ]
+    ],
+    "roc_auc": 85.11,
+    "pr_auc": 36.77,
+    "method_id": "M17",
+    "method": "GraphUAT",
+    "group": "Semi-Supervised",
+    "seed": 43,
+    "train_time_s": 26.49,
+    "peak_mem_mb": 493.67,
+    "selected_epoch": 198,
+    "epochs_run": 248,
+    "best_val_f1": 34.94,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 15,
+      "pseudo_weight": 0.5,
+      "unc_thresh": 0.25,
+      "conf_thresh": 0.9
+    },
+    "diagnostics": {
+      "pseudo_accepted": 3207,
+      "pseudo_per_class": [
+        473,
+        2704,
+        15,
+        0,
+        2,
+        0,
+        13,
+        0
+      ],
+      "pseudo_label_accuracy": 0.9413781762123108,
+      "cumulative": {
+        "accepted_total": 735115,
+        "accepted_per_class": [
+          73768,
+          656378,
+          3062,
+          0,
+          410,
+          0,
+          1497,
+          0
+        ],
+        "epochs_with_pseudo": 233
+      }
+    }
+  },
+  "duration_s": 26.53,
+  "timestamp": "2026-11-20T13:50:24"
+}

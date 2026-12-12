@@ -1,0 +1,203 @@
+{
+  "fingerprint": "727759f9b0caf4d9",
+  "config": {
+    "dataset": "d06_isic2019",
+    "block": "Block_B",
+    "setting": "50:1",
+    "split": 0,
+    "seed": 42,
+    "k": 8,
+    "method_id": "M06",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 0.5
+    }
+  },
+  "setting_info": {
+    "setting": "50:1",
+    "requested_ratio": 50.0,
+    "realized_ratio": 51.0,
+    "labeled_budget_target": 2472,
+    "labeled_total": 2472,
+    "class_counts": {
+      "0": 612,
+      "1": 1071,
+      "2": 350,
+      "3": 115,
+      "4": 200,
+      "5": 21,
+      "6": 37,
+      "7": 66
+    },
+    "infeasible_ratios": {},
+    "seed": 42,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 57.64,
+    "macro_f1": 34.8,
+    "macro_recall": 36.52,
+    "macro_precision": 34.38,
+    "weighted_f1": 58.86,
+    "gmean_original": 26.29,
+    "gmean_nonzero": 26.29,
+    "per_class_recall": {
+      "MEL": 36.35,
+      "NV": 75.96,
+      "BCC": 53.68,
+      "AK": 23.56,
+      "BKL": 36.19,
+      "DF": 2.08,
+      "VASC": 45.1,
+      "SCC": 19.2
+    },
+    "per_class_precision": {
+      "MEL": 43.63,
+      "NV": 78.21,
+      "BCC": 65.15,
+      "AK": 17.9,
+      "BKL": 31.61,
+      "DF": 0.73,
+      "VASC": 26.44,
+      "SCC": 11.37
+    },
+    "per_class_f1": {
+      "MEL": 39.66,
+      "NV": 77.07,
+      "BCC": 58.86,
+      "AK": 20.35,
+      "BKL": 33.75,
+      "DF": 1.08,
+      "VASC": 33.33,
+      "SCC": 14.29
+    },
+    "support": {
+      "MEL": 905,
+      "NV": 2575,
+      "BCC": 665,
+      "AK": 174,
+      "BKL": 525,
+      "DF": 48,
+      "VASC": 51,
+      "SCC": 125
+    },
+    "confusion_matrix": [
+      [
+        329,
+        338,
+        32,
+        33,
+        98,
+        22,
+        10,
+        43
+      ],
+      [
+        262,
+        1956,
+        39,
+        12,
+        189,
+        61,
+        39,
+        17
+      ],
+      [
+        36,
+        44,
+        357,
+        93,
+        58,
+        14,
+        6,
+        57
+      ],
+      [
+        15,
+        3,
+        37,
+        41,
+        45,
+        4,
+        1,
+        28
+      ],
+      [
+        102,
+        114,
+        34,
+        21,
+        190,
+        24,
+        5,
+        35
+      ],
+      [
+        4,
+        21,
+        4,
+        7,
+        4,
+        1,
+        1,
+        6
+      ],
+      [
+        0,
+        17,
+        7,
+        0,
+        3,
+        0,
+        23,
+        1
+      ],
+      [
+        6,
+        8,
+        38,
+        22,
+        14,
+        11,
+        2,
+        24
+      ]
+    ],
+    "roc_auc": 83.29,
+    "pr_auc": 34.85,
+    "method_id": "M06",
+    "method": "Random Oversampling",
+    "group": "Sampling",
+    "seed": 42,
+    "train_time_s": 12.36,
+    "peak_mem_mb": 447.75,
+    "selected_epoch": 262,
+    "epochs_run": 300,
+    "best_val_f1": 36.73,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 0.5
+    },
+    "diagnostics": {
+      "oversampled_train_size": 4899
+    }
+  },
+  "duration_s": 12.4,
+  "timestamp": "2026-11-20T13:58:01"
+}

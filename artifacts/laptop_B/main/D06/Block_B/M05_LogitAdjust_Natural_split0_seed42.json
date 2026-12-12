@@ -1,0 +1,201 @@
+{
+  "fingerprint": "3fac4ade68f9759d",
+  "config": {
+    "dataset": "d06_isic2019",
+    "block": "Block_B",
+    "setting": "Natural",
+    "split": 0,
+    "seed": 42,
+    "k": 8,
+    "method_id": "M05",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "tau": 0.5
+    }
+  },
+  "setting_info": {
+    "setting": "Natural",
+    "requested_ratio": null,
+    "realized_ratio": 54.65,
+    "labeled_budget_target": 2472,
+    "labeled_total": 2472,
+    "class_counts": {
+      "0": 441,
+      "1": 1257,
+      "2": 324,
+      "3": 85,
+      "4": 256,
+      "5": 23,
+      "6": 25,
+      "7": 61
+    },
+    "infeasible_ratios": {},
+    "seed": 42,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 57.95,
+    "macro_f1": 35.6,
+    "macro_recall": 36.37,
+    "macro_precision": 35.17,
+    "weighted_f1": 58.91,
+    "gmean_original": 0.0,
+    "gmean_nonzero": 37.56,
+    "per_class_recall": {
+      "MEL": 41.77,
+      "NV": 73.28,
+      "BCC": 58.5,
+      "AK": 20.11,
+      "BKL": 38.86,
+      "DF": 0.0,
+      "VASC": 39.22,
+      "SCC": 19.2
+    },
+    "per_class_precision": {
+      "MEL": 43.7,
+      "NV": 78.62,
+      "BCC": 59.39,
+      "AK": 18.42,
+      "BKL": 31.34,
+      "DF": 0.0,
+      "VASC": 37.74,
+      "SCC": 12.18
+    },
+    "per_class_f1": {
+      "MEL": 42.71,
+      "NV": 75.86,
+      "BCC": 58.94,
+      "AK": 19.23,
+      "BKL": 34.69,
+      "DF": 0.0,
+      "VASC": 38.46,
+      "SCC": 14.91
+    },
+    "support": {
+      "MEL": 905,
+      "NV": 2575,
+      "BCC": 665,
+      "AK": 174,
+      "BKL": 525,
+      "DF": 48,
+      "VASC": 51,
+      "SCC": 125
+    },
+    "confusion_matrix": [
+      [
+        378,
+        320,
+        47,
+        30,
+        71,
+        8,
+        6,
+        45
+      ],
+      [
+        298,
+        1887,
+        47,
+        17,
+        271,
+        25,
+        19,
+        11
+      ],
+      [
+        46,
+        48,
+        389,
+        76,
+        40,
+        11,
+        4,
+        51
+      ],
+      [
+        16,
+        3,
+        50,
+        35,
+        46,
+        0,
+        1,
+        23
+      ],
+      [
+        114,
+        92,
+        54,
+        17,
+        204,
+        5,
+        3,
+        36
+      ],
+      [
+        5,
+        23,
+        8,
+        4,
+        3,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        20,
+        8,
+        0,
+        1,
+        0,
+        20,
+        2
+      ],
+      [
+        8,
+        7,
+        52,
+        11,
+        15,
+        8,
+        0,
+        24
+      ]
+    ],
+    "roc_auc": 83.54,
+    "pr_auc": 34.9,
+    "method_id": "M05",
+    "method": "Logit Adjustment",
+    "group": "Cost-Sensitive",
+    "seed": 42,
+    "train_time_s": 12.28,
+    "peak_mem_mb": 447.73,
+    "selected_epoch": 262,
+    "epochs_run": 300,
+    "best_val_f1": 38.36,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "tau": 0.5
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 12.33,
+  "timestamp": "2026-11-20T12:58:48"
+}
