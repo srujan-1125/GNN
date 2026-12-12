@@ -1,0 +1,150 @@
+{
+  "fingerprint": "20b06f054fc13e71",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_C",
+    "setting": "5%",
+    "split": 3,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M20",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "alpha_grid": [
+        0.5,
+        0.7,
+        0.85,
+        0.95
+      ],
+      "iters": 50
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.05,
+    "labeled_total": 249,
+    "class_counts": {
+      "0": 98,
+      "1": 45,
+      "2": 65,
+      "3": 33,
+      "4": 8
+    },
+    "seed": 43
+  },
+  "metrics": {
+    "accuracy": 36.26,
+    "macro_f1": 28.77,
+    "macro_recall": 28.32,
+    "macro_precision": 30.06,
+    "weighted_f1": 34.76,
+    "gmean_original": 25.15,
+    "gmean_nonzero": 25.15,
+    "per_class_recall": {
+      "KL0": 57.3,
+      "KL1": 15.05,
+      "KL2": 29.43,
+      "KL3": 19.82,
+      "KL4": 20.0
+    },
+    "per_class_precision": {
+      "KL0": 45.71,
+      "KL1": 20.74,
+      "KL2": 30.62,
+      "KL3": 26.22,
+      "KL4": 27.03
+    },
+    "per_class_f1": {
+      "KL0": 50.85,
+      "KL1": 17.44,
+      "KL2": 30.01,
+      "KL3": 22.57,
+      "KL4": 22.99
+    },
+    "support": {
+      "KL0": 651,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 217,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        373,
+        98,
+        139,
+        35,
+        6
+      ],
+      [
+        164,
+        45,
+        62,
+        25,
+        3
+      ],
+      [
+        193,
+        55,
+        128,
+        48,
+        11
+      ],
+      [
+        75,
+        17,
+        75,
+        43,
+        7
+      ],
+      [
+        11,
+        2,
+        14,
+        13,
+        10
+      ]
+    ],
+    "roc_auc": 60.54,
+    "pr_auc": 27.51,
+    "method_id": "M20",
+    "method": "Label Propagation",
+    "group": "Baseline",
+    "seed": 43,
+    "train_time_s": 0.2,
+    "peak_mem_mb": 161.03,
+    "selected_epoch": 0,
+    "epochs_run": 0,
+    "best_val_f1": 27.03,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "alpha_grid": [
+        0.5,
+        0.7,
+        0.85,
+        0.95
+      ],
+      "iters": 50
+    },
+    "diagnostics": {
+      "selected_alpha": 0.5
+    }
+  },
+  "duration_s": 0.22,
+  "timestamp": "2026-11-18T05:14:08"
+}
