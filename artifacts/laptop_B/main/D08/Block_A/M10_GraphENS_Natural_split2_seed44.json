@@ -1,0 +1,136 @@
+{
+  "fingerprint": "00c094167b54da47",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_A",
+    "setting": "Natural",
+    "split": 2,
+    "seed": 44,
+    "k": 8,
+    "method_id": "M10",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    }
+  },
+  "setting_info": {},
+  "metrics": {
+    "accuracy": 43.4,
+    "macro_f1": 40.27,
+    "macro_recall": 41.26,
+    "macro_precision": 40.51,
+    "weighted_f1": 42.88,
+    "gmean_original": 38.77,
+    "gmean_nonzero": 38.77,
+    "per_class_recall": {
+      "KL0": 63.85,
+      "KL1": 28.76,
+      "KL2": 27.13,
+      "KL3": 32.57,
+      "KL4": 54.0
+    },
+    "per_class_precision": {
+      "KL0": 56.39,
+      "KL1": 22.16,
+      "KL2": 41.84,
+      "KL3": 38.59,
+      "KL4": 43.55
+    },
+    "per_class_f1": {
+      "KL0": 59.88,
+      "KL1": 25.04,
+      "KL2": 32.91,
+      "KL3": 35.32,
+      "KL4": 48.21
+    },
+    "support": {
+      "KL0": 650,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 218,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        415,
+        155,
+        60,
+        20,
+        0
+      ],
+      [
+        152,
+        86,
+        50,
+        10,
+        1
+      ],
+      [
+        126,
+        111,
+        118,
+        72,
+        8
+      ],
+      [
+        41,
+        34,
+        46,
+        71,
+        26
+      ],
+      [
+        2,
+        2,
+        8,
+        11,
+        27
+      ]
+    ],
+    "roc_auc": 74.64,
+    "pr_auc": 40.25,
+    "method_id": "M10",
+    "method": "GraphENS",
+    "group": "Graph Imbalance",
+    "seed": 44,
+    "train_time_s": 26.13,
+    "peak_mem_mb": 293.14,
+    "selected_epoch": 139,
+    "epochs_run": 189,
+    "best_val_f1": 38.83,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "warmup": 5,
+      "mask_frac": 0.01
+    },
+    "diagnostics": {
+      "synthetic_nodes": 2061,
+      "synthetic_per_class": [
+        0,
+        453,
+        278,
+        558,
+        772
+      ]
+    }
+  },
+  "duration_s": 26.16,
+  "timestamp": "2026-11-17T19:29:56"
+}
