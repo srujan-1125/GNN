@@ -1,0 +1,109 @@
+{
+  "fingerprint": "4bd94f5f457f5a17",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "Natural",
+    "split": 0,
+    "seed": 43,
+    "k": 8,
+    "method_id": "B01",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "C_grid": [
+        0.1,
+        1.0,
+        10.0
+      ]
+    }
+  },
+  "setting_info": {
+    "setting": "Natural",
+    "requested_ratio": null,
+    "realized_ratio": 19.77,
+    "labeled_budget_target": 893,
+    "labeled_total": 893,
+    "class_counts": {
+      "0": 850,
+      "1": 43
+    },
+    "infeasible_ratios": {},
+    "seed": 43,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 71.92,
+    "macro_f1": 52.34,
+    "macro_recall": 75.75,
+    "macro_precision": 55.6,
+    "weighted_f1": 79.9,
+    "gmean_original": 75.63,
+    "gmean_nonzero": 75.63,
+    "per_class_recall": {
+      "No stroke": 71.5,
+      "Stroke": 80.0
+    },
+    "per_class_precision": {
+      "No stroke": 98.58,
+      "Stroke": 12.62
+    },
+    "per_class_f1": {
+      "No stroke": 82.89,
+      "Stroke": 21.8
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        695,
+        277
+      ],
+      [
+        10,
+        40
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "B01",
+    "method": "LogReg (balanced)",
+    "group": "Reference (no graph)",
+    "seed": 43,
+    "train_time_s": 0.05,
+    "peak_mem_mb": 0.0,
+    "selected_epoch": 0,
+    "epochs_run": 0,
+    "best_val_f1": 52.95,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "C_grid": [
+        0.1,
+        1.0,
+        10.0
+      ]
+    },
+    "diagnostics": {
+      "selected_C": 1.0
+    }
+  },
+  "duration_s": 0.06,
+  "timestamp": "2026-11-15T22:28:08"
+}

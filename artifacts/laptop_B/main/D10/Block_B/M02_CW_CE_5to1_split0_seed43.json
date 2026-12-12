@@ -1,0 +1,97 @@
+{
+  "fingerprint": "6e7e1995b1c0457b",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "5:1",
+    "split": 0,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M02",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    }
+  },
+  "setting_info": {
+    "setting": "5:1",
+    "requested_ratio": 5.0,
+    "realized_ratio": 4.99,
+    "labeled_budget_target": 893,
+    "labeled_total": 893,
+    "class_counts": {
+      "0": 744,
+      "1": 149
+    },
+    "infeasible_ratios": {},
+    "seed": 43,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 72.8,
+    "macro_f1": 52.72,
+    "macro_recall": 75.27,
+    "macro_precision": 55.6,
+    "weighted_f1": 80.52,
+    "gmean_original": 75.22,
+    "gmean_nonzero": 75.22,
+    "per_class_recall": {
+      "No stroke": 72.53,
+      "Stroke": 78.0
+    },
+    "per_class_precision": {
+      "No stroke": 98.46,
+      "Stroke": 12.75
+    },
+    "per_class_f1": {
+      "No stroke": 83.53,
+      "Stroke": 21.91
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        705,
+        267
+      ],
+      [
+        11,
+        39
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M02",
+    "method": "Class-Weighted CE",
+    "group": "Cost-Sensitive",
+    "seed": 43,
+    "train_time_s": 2.0,
+    "peak_mem_mb": 80.23,
+    "selected_epoch": 13,
+    "epochs_run": 100,
+    "best_val_f1": 51.87,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 2.02,
+  "timestamp": "2026-11-15T22:30:29"
+}

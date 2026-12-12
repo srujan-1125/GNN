@@ -1,0 +1,97 @@
+{
+  "fingerprint": "3a4eb2f6301acd07",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "Natural",
+    "split": 4,
+    "seed": 44,
+    "k": 8,
+    "method_id": "B03",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    }
+  },
+  "setting_info": {
+    "setting": "Natural",
+    "requested_ratio": null,
+    "realized_ratio": 19.43,
+    "labeled_budget_target": 899,
+    "labeled_total": 899,
+    "class_counts": {
+      "0": 855,
+      "1": 44
+    },
+    "infeasible_ratios": {},
+    "seed": 44,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 86.59,
+    "macro_f1": 61.17,
+    "macro_recall": 73.58,
+    "macro_precision": 58.79,
+    "weighted_f1": 89.58,
+    "gmean_original": 72.16,
+    "gmean_nonzero": 72.16,
+    "per_class_recall": {
+      "No stroke": 87.98,
+      "Stroke": 59.18
+    },
+    "per_class_precision": {
+      "No stroke": 97.72,
+      "Stroke": 19.86
+    },
+    "per_class_f1": {
+      "No stroke": 92.59,
+      "Stroke": 29.74
+    },
+    "support": {
+      "No stroke": 973,
+      "Stroke": 49
+    },
+    "confusion_matrix": [
+      [
+        856,
+        117
+      ],
+      [
+        20,
+        29
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "B03",
+    "method": "MLP + Class-Weighted CE",
+    "group": "Reference (no graph)",
+    "seed": 44,
+    "train_time_s": 0.59,
+    "peak_mem_mb": 25.84,
+    "selected_epoch": 80,
+    "epochs_run": 130,
+    "best_val_f1": 59.91,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 0.6,
+  "timestamp": "2026-11-17T04:16:32"
+}
