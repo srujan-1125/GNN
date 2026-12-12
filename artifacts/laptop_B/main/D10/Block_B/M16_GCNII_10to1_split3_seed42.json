@@ -1,0 +1,101 @@
+{
+  "fingerprint": "53a756c0ea1d6223",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "10:1",
+    "split": 3,
+    "seed": 42,
+    "k": 8,
+    "method_id": "M16",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "alpha": 0.1,
+      "theta": 0.5
+    }
+  },
+  "setting_info": {
+    "setting": "10:1",
+    "requested_ratio": 10.0,
+    "realized_ratio": 9.96,
+    "labeled_budget_target": 899,
+    "labeled_total": 899,
+    "class_counts": {
+      "0": 817,
+      "1": 82
+    },
+    "infeasible_ratios": {},
+    "seed": 42,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 93.44,
+    "macro_f1": 60.65,
+    "macro_recall": 59.56,
+    "macro_precision": 62.12,
+    "weighted_f1": 93.06,
+    "gmean_original": 46.22,
+    "gmean_nonzero": 46.22,
+    "per_class_recall": {
+      "No stroke": 97.12,
+      "Stroke": 22.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.03,
+      "Stroke": 28.21
+    },
+    "per_class_f1": {
+      "No stroke": 96.57,
+      "Stroke": 24.72
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        944,
+        28
+      ],
+      [
+        39,
+        11
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M16",
+    "method": "GCNII",
+    "group": "Architecture",
+    "seed": 42,
+    "train_time_s": 14.03,
+    "peak_mem_mb": 91.34,
+    "selected_epoch": 145,
+    "epochs_run": 195,
+    "best_val_f1": 57.65,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "alpha": 0.1,
+      "theta": 0.5
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 14.04,
+  "timestamp": "2026-11-17T02:45:27"
+}

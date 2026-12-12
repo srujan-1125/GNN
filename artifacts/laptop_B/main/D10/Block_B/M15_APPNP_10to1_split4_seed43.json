@@ -1,0 +1,103 @@
+{
+  "fingerprint": "f5339dc49f25d84c",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "10:1",
+    "split": 4,
+    "seed": 43,
+    "k": 8,
+    "method_id": "M15",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "K": 10,
+      "alpha": 0.1,
+      "edge_dropout": 0.0
+    }
+  },
+  "setting_info": {
+    "setting": "10:1",
+    "requested_ratio": 10.0,
+    "realized_ratio": 9.96,
+    "labeled_budget_target": 899,
+    "labeled_total": 899,
+    "class_counts": {
+      "0": 817,
+      "1": 82
+    },
+    "infeasible_ratios": {},
+    "seed": 43,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 94.32,
+    "macro_f1": 54.59,
+    "macro_recall": 53.41,
+    "macro_precision": 59.53,
+    "weighted_f1": 92.99,
+    "gmean_original": 28.38,
+    "gmean_nonzero": 28.38,
+    "per_class_recall": {
+      "No stroke": 98.66,
+      "Stroke": 8.16
+    },
+    "per_class_precision": {
+      "No stroke": 95.52,
+      "Stroke": 23.53
+    },
+    "per_class_f1": {
+      "No stroke": 97.07,
+      "Stroke": 12.12
+    },
+    "support": {
+      "No stroke": 973,
+      "Stroke": 49
+    },
+    "confusion_matrix": [
+      [
+        960,
+        13
+      ],
+      [
+        45,
+        4
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M15",
+    "method": "APPNP",
+    "group": "Architecture",
+    "seed": 43,
+    "train_time_s": 4.45,
+    "peak_mem_mb": 25.84,
+    "selected_epoch": 262,
+    "epochs_run": 300,
+    "best_val_f1": 58.09,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "K": 10,
+      "alpha": 0.1,
+      "edge_dropout": 0.0
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 4.46,
+  "timestamp": "2026-11-17T04:26:14"
+}

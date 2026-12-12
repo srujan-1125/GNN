@@ -1,0 +1,113 @@
+{
+  "fingerprint": "de873a3d1764dddb",
+  "config": {
+    "dataset": "d10_stroke",
+    "block": "Block_B",
+    "setting": "5:1",
+    "split": 3,
+    "seed": 42,
+    "k": 8,
+    "method_id": "M20",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "alpha_grid": [
+        0.5,
+        0.7,
+        0.85,
+        0.95
+      ],
+      "iters": 50
+    }
+  },
+  "setting_info": {
+    "setting": "5:1",
+    "requested_ratio": 5.0,
+    "realized_ratio": 4.99,
+    "labeled_budget_target": 899,
+    "labeled_total": 899,
+    "class_counts": {
+      "0": 749,
+      "1": 150
+    },
+    "infeasible_ratios": {},
+    "seed": 42,
+    "policy": "fixed_budget_exponential_longtail_v3"
+  },
+  "metrics": {
+    "accuracy": 89.14,
+    "macro_f1": 56.58,
+    "macro_recall": 59.19,
+    "macro_precision": 55.49,
+    "weighted_f1": 90.5,
+    "gmean_original": 49.01,
+    "gmean_nonzero": 49.01,
+    "per_class_recall": {
+      "No stroke": 92.39,
+      "Stroke": 26.0
+    },
+    "per_class_precision": {
+      "No stroke": 96.04,
+      "Stroke": 14.94
+    },
+    "per_class_f1": {
+      "No stroke": 94.18,
+      "Stroke": 18.98
+    },
+    "support": {
+      "No stroke": 972,
+      "Stroke": 50
+    },
+    "confusion_matrix": [
+      [
+        898,
+        74
+      ],
+      [
+        37,
+        13
+      ]
+    ],
+    "roc_auc": null,
+    "pr_auc": null,
+    "method_id": "M20",
+    "method": "Label Propagation",
+    "group": "Baseline",
+    "seed": 42,
+    "train_time_s": 0.15,
+    "peak_mem_mb": 80.23,
+    "selected_epoch": 0,
+    "epochs_run": 0,
+    "best_val_f1": 54.07,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "alpha_grid": [
+        0.5,
+        0.7,
+        0.85,
+        0.95
+      ],
+      "iters": 50
+    },
+    "diagnostics": {
+      "selected_alpha": 0.95
+    }
+  },
+  "duration_s": 0.16,
+  "timestamp": "2026-11-17T02:40:04"
+}
