@@ -1,0 +1,132 @@
+{
+  "fingerprint": "204ad03300562536",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_D",
+    "setting": "k=20",
+    "split": 1,
+    "seed": 42,
+    "k": 20,
+    "method_id": "M11",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "ppr_alpha": 0.15
+    }
+  },
+  "setting_info": {
+    "k": 20,
+    "num_edges": 263644,
+    "edge_homophily": 0.3524
+  },
+  "metrics": {
+    "accuracy": 40.5,
+    "macro_f1": 35.83,
+    "macro_recall": 42.23,
+    "macro_precision": 34.67,
+    "weighted_f1": 40.96,
+    "gmean_original": 38.63,
+    "gmean_nonzero": 38.63,
+    "per_class_recall": {
+      "KL0": 54.07,
+      "KL1": 27.09,
+      "KL2": 34.02,
+      "KL3": 23.96,
+      "KL4": 72.0
+    },
+    "per_class_precision": {
+      "KL0": 60.27,
+      "KL1": 24.32,
+      "KL2": 37.56,
+      "KL3": 28.11,
+      "KL4": 23.08
+    },
+    "per_class_f1": {
+      "KL0": 57.0,
+      "KL1": 25.63,
+      "KL2": 35.71,
+      "KL3": 25.87,
+      "KL4": 34.95
+    },
+    "support": {
+      "KL0": 651,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 217,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        352,
+        147,
+        115,
+        25,
+        12
+      ],
+      [
+        107,
+        81,
+        80,
+        22,
+        9
+      ],
+      [
+        93,
+        83,
+        148,
+        76,
+        35
+      ],
+      [
+        30,
+        21,
+        50,
+        52,
+        64
+      ],
+      [
+        2,
+        1,
+        1,
+        10,
+        36
+      ]
+    ],
+    "roc_auc": 71.79,
+    "pr_auc": 37.54,
+    "method_id": "M11",
+    "method": "ReNode",
+    "group": "Topology Reweight",
+    "seed": 42,
+    "train_time_s": 23.34,
+    "peak_mem_mb": 319.62,
+    "selected_epoch": 120,
+    "epochs_run": 170,
+    "best_val_f1": 35.61,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "ppr_alpha": 0.15
+    },
+    "diagnostics": {
+      "renode_weight_min": 0.5,
+      "renode_weight_max": 1.5
+    }
+  },
+  "duration_s": 23.47,
+  "timestamp": "2026-11-17T18:31:45"
+}

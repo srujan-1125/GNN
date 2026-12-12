@@ -1,0 +1,148 @@
+{
+  "fingerprint": "20c775433ecfbbac",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_D",
+    "setting": "k=5",
+    "split": 1,
+    "seed": 44,
+    "k": 5,
+    "method_id": "M09",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "lambda_edge": 0.1,
+      "k_edges": 8,
+      "pretrain_epochs": 50,
+      "refresh_every": 10,
+      "cand_pool": 8192
+    }
+  },
+  "setting_info": {
+    "k": 5,
+    "num_edges": 67286,
+    "edge_homophily": 0.3692
+  },
+  "metrics": {
+    "accuracy": 46.85,
+    "macro_f1": 43.36,
+    "macro_recall": 42.22,
+    "macro_precision": 45.75,
+    "weighted_f1": 45.75,
+    "gmean_original": 38.65,
+    "gmean_nonzero": 38.65,
+    "per_class_recall": {
+      "KL0": 65.59,
+      "KL1": 16.72,
+      "KL2": 40.23,
+      "KL3": 46.54,
+      "KL4": 42.0
+    },
+    "per_class_precision": {
+      "KL0": 57.39,
+      "KL1": 23.47,
+      "KL2": 40.7,
+      "KL3": 43.53,
+      "KL4": 63.64
+    },
+    "per_class_f1": {
+      "KL0": 61.22,
+      "KL1": 19.53,
+      "KL2": 40.46,
+      "KL3": 44.99,
+      "KL4": 50.6
+    },
+    "support": {
+      "KL0": 651,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 217,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        427,
+        99,
+        108,
+        16,
+        1
+      ],
+      [
+        152,
+        50,
+        81,
+        15,
+        1
+      ],
+      [
+        130,
+        51,
+        175,
+        77,
+        2
+      ],
+      [
+        33,
+        12,
+        63,
+        101,
+        8
+      ],
+      [
+        2,
+        1,
+        3,
+        23,
+        21
+      ]
+    ],
+    "roc_auc": 75.68,
+    "pr_auc": 43.45,
+    "method_id": "M09",
+    "method": "GraphSMOTE",
+    "group": "Graph Imbalance",
+    "seed": 44,
+    "train_time_s": 31.09,
+    "peak_mem_mb": 450.78,
+    "selected_epoch": 96,
+    "epochs_run": 146,
+    "best_val_f1": 44.7,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "lambda_edge": 0.1,
+      "k_edges": 8,
+      "pretrain_epochs": 50,
+      "refresh_every": 10,
+      "cand_pool": 8192
+    },
+    "diagnostics": {
+      "synthetic_per_class": [
+        0,
+        453,
+        278,
+        558,
+        772
+      ],
+      "k_edges": 8
+    }
+  },
+  "duration_s": 35.37,
+  "timestamp": "2026-11-17T17:27:21"
+}
