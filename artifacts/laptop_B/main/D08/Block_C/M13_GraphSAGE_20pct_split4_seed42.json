@@ -1,0 +1,134 @@
+{
+  "fingerprint": "8be0e35b8b73ec63",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_C",
+    "setting": "20%",
+    "split": 4,
+    "seed": 42,
+    "k": 8,
+    "method_id": "M13",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.2,
+    "labeled_total": 990,
+    "class_counts": {
+      "0": 390,
+      "1": 179,
+      "2": 261,
+      "3": 130,
+      "4": 30
+    },
+    "seed": 42
+  },
+  "metrics": {
+    "accuracy": 48.24,
+    "macro_f1": 43.48,
+    "macro_recall": 42.81,
+    "macro_precision": 44.81,
+    "weighted_f1": 47.82,
+    "gmean_original": 40.01,
+    "gmean_nonzero": 40.01,
+    "per_class_recall": {
+      "KL0": 62.52,
+      "KL1": 19.73,
+      "KL2": 49.2,
+      "KL3": 45.37,
+      "KL4": 37.25
+    },
+    "per_class_precision": {
+      "KL0": 62.81,
+      "KL1": 24.79,
+      "KL2": 43.23,
+      "KL3": 41.88,
+      "KL4": 51.35
+    },
+    "per_class_f1": {
+      "KL0": 62.66,
+      "KL1": 21.97,
+      "KL2": 46.02,
+      "KL3": 43.56,
+      "KL4": 43.18
+    },
+    "support": {
+      "KL0": 651,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 216,
+      "KL4": 51
+    },
+    "confusion_matrix": [
+      [
+        407,
+        109,
+        112,
+        21,
+        2
+      ],
+      [
+        141,
+        59,
+        84,
+        15,
+        0
+      ],
+      [
+        85,
+        60,
+        214,
+        75,
+        1
+      ],
+      [
+        15,
+        9,
+        79,
+        98,
+        15
+      ],
+      [
+        0,
+        1,
+        6,
+        25,
+        19
+      ]
+    ],
+    "roc_auc": 77.76,
+    "pr_auc": 42.27,
+    "method_id": "M13",
+    "method": "GraphSAGE",
+    "group": "Architecture",
+    "seed": 42,
+    "train_time_s": 44.92,
+    "peak_mem_mb": 310.49,
+    "selected_epoch": 249,
+    "epochs_run": 299,
+    "best_val_f1": 43.28,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0
+    },
+    "diagnostics": {}
+  },
+  "duration_s": 44.95,
+  "timestamp": "2026-11-18T20:20:16"
+}

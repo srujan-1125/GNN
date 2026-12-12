@@ -1,0 +1,138 @@
+{
+  "fingerprint": "e541869a20577d60",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_C",
+    "setting": "10%",
+    "split": 1,
+    "seed": 44,
+    "k": 8,
+    "method_id": "M06",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.1,
+    "labeled_total": 495,
+    "class_counts": {
+      "0": 195,
+      "1": 90,
+      "2": 130,
+      "3": 65,
+      "4": 15
+    },
+    "seed": 44
+  },
+  "metrics": {
+    "accuracy": 42.86,
+    "macro_f1": 36.64,
+    "macro_recall": 38.49,
+    "macro_precision": 36.13,
+    "weighted_f1": 41.93,
+    "gmean_original": 35.57,
+    "gmean_nonzero": 35.57,
+    "per_class_recall": {
+      "KL0": 65.59,
+      "KL1": 20.4,
+      "KL2": 27.13,
+      "KL3": 37.33,
+      "KL4": 42.0
+    },
+    "per_class_precision": {
+      "KL0": 56.48,
+      "KL1": 20.75,
+      "KL2": 41.99,
+      "KL3": 32.66,
+      "KL4": 28.77
+    },
+    "per_class_f1": {
+      "KL0": 60.7,
+      "KL1": 20.57,
+      "KL2": 32.96,
+      "KL3": 34.84,
+      "KL4": 34.15
+    },
+    "support": {
+      "KL0": 651,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 217,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        427,
+        109,
+        64,
+        45,
+        6
+      ],
+      [
+        160,
+        61,
+        50,
+        23,
+        5
+      ],
+      [
+        132,
+        97,
+        118,
+        76,
+        12
+      ],
+      [
+        34,
+        25,
+        48,
+        81,
+        29
+      ],
+      [
+        3,
+        2,
+        1,
+        23,
+        21
+      ]
+    ],
+    "roc_auc": 70.5,
+    "pr_auc": 36.41,
+    "method_id": "M06",
+    "method": "Random Oversampling",
+    "group": "Sampling",
+    "seed": 44,
+    "train_time_s": 12.52,
+    "peak_mem_mb": 161.04,
+    "selected_epoch": 137,
+    "epochs_run": 187,
+    "best_val_f1": 35.5,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0
+    },
+    "diagnostics": {
+      "oversampled_train_size": 975
+    }
+  },
+  "duration_s": 12.54,
+  "timestamp": "2026-11-17T15:18:40"
+}

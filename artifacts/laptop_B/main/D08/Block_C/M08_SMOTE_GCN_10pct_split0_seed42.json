@@ -1,0 +1,147 @@
+{
+  "fingerprint": "7b644b0e2e7b6c65",
+  "config": {
+    "dataset": "d08_kneeoa",
+    "block": "Block_C",
+    "setting": "10%",
+    "split": 0,
+    "seed": 42,
+    "k": 8,
+    "method_id": "M08",
+    "backbone": "main",
+    "protocol": "v4_5split_fixedbudget_labelfrac_tuned_minep100",
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 5
+    }
+  },
+  "setting_info": {
+    "label_fraction_of_pool": 0.1,
+    "labeled_total": 495,
+    "class_counts": {
+      "0": 195,
+      "1": 90,
+      "2": 130,
+      "3": 65,
+      "4": 15
+    },
+    "seed": 42
+  },
+  "metrics": {
+    "accuracy": 41.16,
+    "macro_f1": 37.56,
+    "macro_recall": 36.86,
+    "macro_precision": 42.74,
+    "weighted_f1": 41.02,
+    "gmean_original": 34.55,
+    "gmean_nonzero": 34.55,
+    "per_class_recall": {
+      "KL0": 55.23,
+      "KL1": 22.74,
+      "KL2": 29.89,
+      "KL3": 50.46,
+      "KL4": 26.0
+    },
+    "per_class_precision": {
+      "KL0": 55.15,
+      "KL1": 22.22,
+      "KL2": 39.63,
+      "KL3": 31.7,
+      "KL4": 65.0
+    },
+    "per_class_f1": {
+      "KL0": 55.19,
+      "KL1": 22.48,
+      "KL2": 34.08,
+      "KL3": 38.94,
+      "KL4": 37.14
+    },
+    "support": {
+      "KL0": 650,
+      "KL1": 299,
+      "KL2": 435,
+      "KL3": 218,
+      "KL4": 50
+    },
+    "confusion_matrix": [
+      [
+        359,
+        159,
+        82,
+        48,
+        2
+      ],
+      [
+        140,
+        68,
+        62,
+        28,
+        1
+      ],
+      [
+        115,
+        58,
+        130,
+        130,
+        2
+      ],
+      [
+        36,
+        21,
+        49,
+        110,
+        2
+      ],
+      [
+        1,
+        0,
+        5,
+        31,
+        13
+      ]
+    ],
+    "roc_auc": 71.65,
+    "pr_auc": 38.8,
+    "method_id": "M08",
+    "method": "SMOTE-GCN",
+    "group": "Sampling",
+    "seed": 42,
+    "train_time_s": 7.53,
+    "peak_mem_mb": 199.6,
+    "selected_epoch": 54,
+    "epochs_run": 104,
+    "best_val_f1": 38.61,
+    "hparams": {
+      "lr": 0.01,
+      "wd": 5e-05,
+      "hidden": 128,
+      "dropout": 0.5,
+      "epochs": 300,
+      "patience": 50,
+      "min_epochs": 100,
+      "syn_cap_mult": 2.0,
+      "target_ratio": 1.0,
+      "k_smote": 5
+    },
+    "diagnostics": {
+      "synthetic_nodes": 480,
+      "synthetic_per_class": [
+        0,
+        105,
+        65,
+        130,
+        180
+      ]
+    }
+  },
+  "duration_s": 7.57,
+  "timestamp": "2026-11-17T08:15:07"
+}
